@@ -1,0 +1,1401 @@
+<!DOCTYPE html>
+<html lang="fr" class="font-poppins font-lato">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos Services - D&S TRADING and Services SARL</title>
+    <meta name="description" content="Solutions logistiques complètes pour vos exportations : transport, transit, documentation et conseil export vers les ports d'Afrique de l'Ouest.">
+    <meta name="keywords" content="services logistiques, transport, transit, export, documentation, Tema, Abidjan, Lomé, Cotonou">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+    
+    <!-- Local Fonts -->
+    <link rel="stylesheet" href="assets/fonts/local-fonts.css">
+    
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style type="text/tailwindcss">
+        @theme {
+          --color-background: #f8f7f3;
+          --color-foreground: #474040;
+          --color-card: #ffffff;
+          --color-card-foreground: #1c1c1c;
+          --color-popover: #ffffff;
+          --color-popover-foreground: #1c1c1c;
+          --color-primary: #5a3825;
+          --color-primary-foreground: #f8f7f3;
+          --color-secondary: #d4a017;
+          --color-secondary-foreground: #1c1c1c;
+          --color-muted: #e8e6e0;
+          --color-muted-foreground: #6b6b6b;
+          --color-accent: #8b9a46;
+          --color-accent-foreground: #f8f7f3;
+          --color-destructive: #dc2626;
+          --color-destructive-foreground: #f8f7f3;
+          --color-border: #d4c9be;
+          --color-input: #e8e6e0;
+          --color-ring: #d4a017;
+      
+          --font-sans: "Lato", sans-serif;
+          --font-serif: "Poppins", sans-serif;
+          --font-poppins: "Poppins", sans-serif;
+          --font-lato: "Lato", sans-serif;
+      
+          @keyframes fade-in {
+            0% {
+              opacity: 0;
+              transform: translateY(20px);
+            }
+            100% {
+              opacity: 1;
+              transform: translateY(0);
+            }
+          }
+      
+          @keyframes fade-in-up {
+            0% {
+              opacity: 0;
+              transform: translateY(30px);
+            }
+            100% {
+              opacity: 1;
+              transform: translateY(0);
+            }
+          }
+      
+          --animate-fade-in: fade-in 0.8s ease-out;
+          --animate-fade-in-up: fade-in-up 0.8s ease-out 0.2s both;
+        }
+      </style>
+      
+    
+    <!-- Custom Styles -->
+    <style>
+        .glass {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        
+        .glass-dark {
+            background: rgba(90, 56, 37, 0.7);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(212, 160, 23, 0.2);
+        }
+        
+        .glass-secondary {
+            background: rgba(212, 160, 23, 0.7);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(212, 160, 23, 0.2);
+        }
+        
+        body {
+            font-family: 'Lato', sans-serif;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Poppins', sans-serif;
+        }
+    </style>
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</head>
+<body>
+    <!-- NAVIGATION -->
+    <nav class="fixed top-6 left-1/2 -translate-x-1/2 z-50 transition-all duration-500" id="navigation">
+        <div class="glass rounded-full px-8 py-4 shadow-2xl border border-white/20 transition-all duration-300">
+            <div class="flex items-center gap-8">
+                <!-- Logo -->
+                <a href="index.html" class="flex items-center gap-2 mr-4">
+                    <div class="text-xl font-bold text-primary font-serif whitespace-nowrap">D&S TRADING</div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden lg:flex items-center gap-6">
+                    <a href="index.html" class="text-foreground hover:text-secondary transition-colors duration-300 font-medium whitespace-nowrap relative group">
+                        Accueil
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-secondary transition-all duration-300 group-hover:w-full"></span>
+                    </a>
+                    <a href="about.html" class="text-foreground hover:text-secondary transition-colors duration-300 font-medium whitespace-nowrap relative group">
+                        À propos
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-secondary transition-all duration-300 group-hover:w-full"></span>
+                    </a>
+                    <a href="products.html" class="text-foreground hover:text-secondary transition-colors duration-300 font-medium whitespace-nowrap relative group">
+                        Produits
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-secondary transition-all duration-300 group-hover:w-full"></span>
+                    </a>
+                    <a href="services.html" class="text-secondary transition-colors duration-300 font-medium whitespace-nowrap relative group">
+                        Services
+                        <span class="absolute -bottom-1 left-0 w-full h-0.5 bg-secondary transition-all duration-300"></span>
+                    </a>
+                    <a href="contact.html" class="bg-secondary hover:bg-secondary/90 text-secondary-foreground rounded-full px-6 py-2 font-medium transition-colors duration-300 text-sm">
+                        Contact
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button class="lg:hidden text-foreground ml-4" id="mobile-menu-btn" aria-label="Toggle menu">
+                    <i data-lucide="menu" id="menu-icon" style="width: 24px; height: 24px;"></i>
+                    <i data-lucide="x" id="close-icon" style="width: 24px; height: 24px; display: none;"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="lg:hidden fixed top-24 left-1/2 -translate-x-1/2 z-40 bg-white/95 backdrop-blur-xl rounded-2xl p-4 shadow-xl border border-white/20 hidden transition-all duration-300 transform max-w-xs w-80 glass" id="mobile-menu">
+            <div class="flex flex-col gap-3">
+                <a href="index.html" class="text-foreground hover:text-secondary transition-colors duration-300 font-medium py-2 px-2 rounded-lg hover:bg-secondary/10">Accueil</a>
+                <a href="about.html" class="text-foreground hover:text-secondary transition-colors duration-300 font-medium py-2 px-2 rounded-lg hover:bg-secondary/10">À propos</a>
+                <a href="products.html" class="text-foreground hover:text-secondary transition-colors duration-300 font-medium py-2 px-2 rounded-lg hover:bg-secondary/10">Produits</a>
+                <a href="services.html" class="text-secondary transition-colors duration-300 font-medium py-2 px-2 rounded-lg bg-secondary/10">Services</a>
+                <a href="contact.html" class="text-foreground hover:text-secondary transition-colors duration-300 font-medium py-2 px-2 rounded-lg hover:bg-secondary/10">Contact</a>
+                <div class="border-t border-gray-200 pt-3 mt-2">
+                    <a href="contact.html" class="bg-secondary hover:bg-secondary/90 text-secondary-foreground w-full rounded-full py-2.5 px-4 text-center font-medium transition-colors duration-300 block">
+                        Nous contacter
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main>
+        <!-- HERO SECTION -->
+        <section class="relative pt-40 pb-20 overflow-hidden bg-gradient-to-br from-background via-muted/10 to-background">
+            <!-- Geometric elements -->
+            <div class="absolute top-20 right-20 w-48 h-48 border-2 border-secondary/10 rounded-full animate-spin" style="animation-duration: 30s;"></div>
+            <div class="absolute bottom-20 left-20 w-32 h-32 bg-accent/5 rotate-45 animate-pulse"></div>
+            <div class="absolute top-1/2 left-1/4 w-16 h-16 bg-primary/5 rounded-full animate-bounce" style="animation-delay: 1s; animation-duration: 4s;"></div>
+
+            <div class="container mx-auto px-4 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    <!-- Left content -->
+                    <div class="lg:col-span-7">
+                        <!-- Badge -->
+                        <div class="relative inline-block mb-6">
+                            <div class="absolute -inset-2 bg-secondary/20 rounded-full blur-lg"></div>
+                            <div class="relative px-6 py-2 rounded-full bg-secondary/10 text-sm font-medium text-secondary border border-secondary/20">
+                                <div class="flex items-center gap-2">
+                                    <i data-lucide="truck" style="width: 16px; height: 16px;"></i>
+                                    <span>Solutions logistiques complètes</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Title -->
+                        <h1 class="text-6xl md:text-7xl font-bold mb-8 text-primary animate-fade-in leading-tight">
+                            Votre partenaire export,
+                            <br />
+                            <span class="text-secondary">de la récolte au port</span>
+                        </h1>
+                        
+                        <!-- Description -->
+                        <p class="text-xl text-muted-foreground animate-fade-in-up leading-relaxed mb-8">
+                            Des <span class="text-accent font-semibold">solutions logistiques sur mesure</span> 
+                            pour vos exportations agricoles vers l'Afrique de l'Ouest.
+                        </p>
+                        
+                        <!-- CTA -->
+                        <a href="contact.html" class="bg-secondary/10 hover:bg-secondary/20 text-secondary text-lg rounded-full px-10 py-4 font-semibold transition-colors duration-300 inline-flex items-center gap-2 border border-secondary/20">
+                            Demander un devis
+                            <i data-lucide="message-circle" style="width: 20px; height: 20px;"></i>
+                        </a>
+                    </div>
+
+                    <!-- Right image -->
+                    <div class="lg:col-span-5">
+                        <div class="relative group">
+                            <!-- Geometric backgrounds -->
+                            <div class="absolute -top-8 -right-8 w-64 h-64 bg-secondary/10 rounded-[3rem] group-hover:rotate-3 transition-transform duration-500"></div>
+                            <div class="absolute -bottom-8 -left-8 w-64 h-64 bg-accent/10 rounded-[3rem] group-hover:-rotate-3 transition-transform duration-500"></div>
+                            
+                            <!-- Main image -->
+                            <div class="relative rounded-[3rem] overflow-hidden shadow-2xl">
+                                <img
+                                    src="assets/images/logistics-trucks-and-shipping-containers.jpg"
+                                    alt="Services logistiques"
+                                    class="w-full h-[500px] object-cover group-hover:scale-105 transition-transform duration-700"
+                                />
+                                <div class="absolute inset-0 bg-primary/20"></div>
+                                
+                                <!-- Floating stats -->
+                                <div class="absolute bottom-6 left-6 right-6">
+                                    <div class="bg-white/90 backdrop-blur-sm rounded-2xl p-4 flex justify-between items-center">
+                                        <div>
+                                            <div class="text-2xl font-bold text-primary">4</div>
+                                            <div class="text-xs text-muted-foreground">Ports couverts</div>
+                                        </div>
+                                        <div class="text-right">
+                                            <div class="text-xl font-bold text-secondary">24/7</div>
+                                            <div class="text-xs text-muted-foreground">Disponible</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Transition to next section -->
+            <div class="absolute bottom-0 left-0 right-0 h-16 bg-gradient-to-b from-transparent to-muted/30"></div>
+        </section>
+
+        <!-- NOS PRESTATIONS SECTION -->
+        <section class="py-20 bg-background relative">
+            <div class="container mx-auto px-4 lg:px-8">
+                <!-- Section header -->
+                <div class="text-center mb-16">
+                    <div class="inline-block px-4 py-2 bg-secondary/10 rounded-full mb-6 text-sm font-semibold text-secondary">
+                        Nos services
+                    </div>
+                    <h2 class="text-4xl md:text-5xl font-bold text-primary mb-4">
+                        Nos <span class="text-secondary">prestations</span>
+                    </h2>
+                    <p class="text-xl text-muted-foreground max-w-2xl mx-auto">
+                        Cliquez sur un service pour découvrir les détails
+                    </p>
+                </div>
+
+                <!-- Interactive services -->
+                <div class="max-w-6xl mx-auto">
+                    <!-- Service tabs -->
+                    <div class="grid grid-cols-1 md:grid-cols-4 gap-4 mb-12">
+                        <button class="service-tab active bg-white rounded-2xl p-6 border-2 border-secondary text-left hover:shadow-lg transition-all duration-300" data-service="transport">
+                            <div class="w-12 h-12 bg-secondary/10 rounded-xl flex items-center justify-center mb-4">
+                                <i data-lucide="truck" class="text-secondary" style="width: 24px; height: 24px;"></i>
+                            </div>
+                            <h3 class="font-bold text-primary mb-2">Transport</h3>
+                            <p class="text-sm text-muted-foreground">Flotte de 15+ camions</p>
+                        </button>
+
+                        <button class="service-tab bg-white rounded-2xl p-6 border-2 border-gray-200 text-left hover:shadow-lg transition-all duration-300" data-service="transit">
+                            <div class="w-12 h-12 bg-accent/10 rounded-xl flex items-center justify-center mb-4">
+                                <i data-lucide="ship" class="text-accent" style="width: 24px; height: 24px;"></i>
+                            </div>
+                            <h3 class="font-bold text-primary mb-2">Transit</h3>
+                            <p class="text-sm text-muted-foreground">Passages frontaliers</p>
+                        </button>
+
+                        <button class="service-tab bg-white rounded-2xl p-6 border-2 border-gray-200 text-left hover:shadow-lg transition-all duration-300" data-service="documentation">
+                            <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center mb-4">
+                                <i data-lucide="file-text" class="text-primary" style="width: 24px; height: 24px;"></i>
+                            </div>
+                            <h3 class="font-bold text-primary mb-2">Documentation</h3>
+                            <p class="text-sm text-muted-foreground">Certificats export</p>
+                        </button>
+
+                        <button class="service-tab bg-white rounded-2xl p-6 border-2 border-gray-200 text-left hover:shadow-lg transition-all duration-300" data-service="integration">
+                            <div class="w-12 h-12 bg-secondary/10 rounded-xl flex items-center justify-center mb-4">
+                                <i data-lucide="package-check" class="text-secondary" style="width: 24px; height: 24px;"></i>
+                            </div>
+                            <h3 class="font-bold text-primary mb-2">Clé en Main</h3>
+                            <p class="text-sm text-muted-foreground">Service intégré</p>
+                        </button>
+                    </div>
+
+                    <!-- Service details -->
+                    <div class="bg-white rounded-3xl p-12 border border-gray-200">
+                        <!-- Transport details -->
+                        <div class="service-content active" id="transport-content">
+                            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                                <div>
+                                    <h3 class="text-3xl font-bold text-primary mb-6">Transport & Logistique</h3>
+                                    <p class="text-muted-foreground leading-relaxed mb-8">
+                                        Notre flotte de <strong>15+ camions en expansion constante</strong> assure l'évacuation 
+                                        des produits depuis l'intérieur de la sous-région vers les ports d'exportation, 
+                                        avec possibilité de transport inverse.
+                                    </p>
+                                    
+                                    <div class="space-y-4">
+                                        <div class="flex items-center gap-3">
+                                            <div class="w-8 h-8 bg-secondary/10 rounded-full flex items-center justify-center">
+                                                <i data-lucide="check" class="text-secondary" style="width: 16px; height: 16px;"></i>
+                                            </div>
+                                            <span>Flotte moderne et fiable</span>
+                                        </div>
+                                        <div class="flex items-center gap-3">
+                                            <div class="w-8 h-8 bg-secondary/10 rounded-full flex items-center justify-center">
+                                                <i data-lucide="check" class="text-secondary" style="width: 16px; height: 16px;"></i>
+                                            </div>
+                                            <span>Grande flexibilité opérationnelle</span>
+                                        </div>
+                                        <div class="flex items-center gap-3">
+                                            <div class="w-8 h-8 bg-secondary/10 rounded-full flex items-center justify-center">
+                                                <i data-lucide="check" class="text-secondary" style="width: 16px; height: 16px;"></i>
+                                            </div>
+                                            <span>Livraisons dans les délais</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="text-center">
+                                    <div class="bg-secondary/5 rounded-2xl p-8">
+                                        <div class="text-4xl font-bold text-secondary mb-2">15+</div>
+                                        <div class="text-muted-foreground mb-4">Camions actifs</div>
+                                        <div class="text-2xl font-bold text-accent mb-2">100%</div>
+                                        <div class="text-muted-foreground">Délais respectés</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Transit details -->
+                        <div class="service-content hidden" id="transit-content">
+                            <div class="text-center">
+                                <h3 class="text-3xl font-bold text-primary mb-6">Transit International</h3>
+                                <p class="text-muted-foreground leading-relaxed mb-8 max-w-3xl mx-auto">
+                                    Nos agents répartis sur des points stratégiques le long des différents corridors 
+                                    assurent un suivi rigoureux des cargaisons et facilitent les passages frontaliers 
+                                    pour des livraisons rapides et sécurisées.
+                                </p>
+                                
+                                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                                    <div class="bg-accent/5 rounded-2xl p-6">
+                                        <i data-lucide="users" class="text-accent mx-auto mb-4" style="width: 32px; height: 32px;"></i>
+                                        <h4 class="font-bold text-primary mb-2">Agents Stratégiques</h4>
+                                        <p class="text-sm text-muted-foreground">Positionnés sur les corridors clés</p>
+                                    </div>
+                                    <div class="bg-accent/5 rounded-2xl p-6">
+                                        <i data-lucide="eye" class="text-accent mx-auto mb-4" style="width: 32px; height: 32px;"></i>
+                                        <h4 class="font-bold text-primary mb-2">Suivi Rigoureux</h4>
+                                        <p class="text-sm text-muted-foreground">Surveillance continue des cargaisons</p>
+                                    </div>
+                                    <div class="bg-accent/5 rounded-2xl p-6">
+                                        <i data-lucide="zap" class="text-accent mx-auto mb-4" style="width: 32px; height: 32px;"></i>
+                                        <h4 class="font-bold text-primary mb-2">Passages Rapides</h4>
+                                        <p class="text-sm text-muted-foreground">Facilitation des formalités</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Documentation details -->
+                        <div class="service-content hidden" id="documentation-content">
+                            <div class="text-center">
+                                <h3 class="text-3xl font-bold text-primary mb-6">Documentation Complète</h3>
+                                <p class="text-muted-foreground leading-relaxed mb-8 max-w-3xl mx-auto">
+                                    Nous prenons en charge la préparation de tous les documents nécessaires à l'exportation, 
+                                    garantissant la conformité avec les réglementations internationales.
+                                </p>
+                                
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                                    <div class="bg-primary/5 rounded-2xl p-8 text-left">
+                                        <h4 class="font-bold text-primary mb-4">Documents Officiels</h4>
+                                        <ul class="space-y-3">
+                                            <li class="flex items-center gap-3">
+                                                <i data-lucide="file-check" class="text-primary" style="width: 16px; height: 16px;"></i>
+                                                <span>Certificats d'origine</span>
+                                            </li>
+                                            <li class="flex items-center gap-3">
+                                                <i data-lucide="file-check" class="text-primary" style="width: 16px; height: 16px;"></i>
+                                                <span>Certificats phytosanitaires</span>
+                                            </li>
+                                            <li class="flex items-center gap-3">
+                                                <i data-lucide="file-check" class="text-primary" style="width: 16px; height: 16px;"></i>
+                                                <span>Documents réglementaires</span>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    
+                                    <div class="bg-primary/5 rounded-2xl p-8 text-left">
+                                        <h4 class="font-bold text-primary mb-4">Avantages</h4>
+                                        <ul class="space-y-3">
+                                            <li class="flex items-center gap-3">
+                                                <i data-lucide="shield-check" class="text-primary" style="width: 16px; height: 16px;"></i>
+                                                <span>Conformité garantie</span>
+                                            </li>
+                                            <li class="flex items-center gap-3">
+                                                <i data-lucide="clock" class="text-primary" style="width: 16px; height: 16px;"></i>
+                                                <span>Traitement rapide</span>
+                                            </li>
+                                            <li class="flex items-center gap-3">
+                                                <i data-lucide="users" class="text-primary" style="width: 16px; height: 16px;"></i>
+                                                <span>Expertise reconnue</span>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Integration details -->
+                        <div class="service-content hidden" id="integration-content">
+                            <div class="text-center">
+                                <h3 class="text-3xl font-bold text-primary mb-6">Service Clé en Main</h3>
+                                <p class="text-muted-foreground leading-relaxed mb-8 max-w-3xl mx-auto">
+                                    Notre approche intégrée vous offre un service complet, garantissant tranquillité d'esprit, 
+                                    efficacité et fiabilité dans l'acheminement de vos produits.
+                                </p>
+                                
+                                <div class="bg-secondary/5 rounded-2xl p-8">
+                                    <h4 class="text-xl font-bold text-primary mb-6">Tout inclus</h4>
+                                    <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                                        <div class="text-center">
+                                            <i data-lucide="truck" class="text-secondary mx-auto mb-2" style="width: 24px; height: 24px;"></i>
+                                            <div class="text-sm font-medium">Transport</div>
+                                        </div>
+                                        <div class="text-center">
+                                            <i data-lucide="ship" class="text-secondary mx-auto mb-2" style="width: 24px; height: 24px;"></i>
+                                            <div class="text-sm font-medium">Transit</div>
+                                        </div>
+                                        <div class="text-center">
+                                            <i data-lucide="file-text" class="text-secondary mx-auto mb-2" style="width: 24px; height: 24px;"></i>
+                                            <div class="text-sm font-medium">Documentation</div>
+                                        </div>
+                                        <div class="text-center">
+                                            <i data-lucide="headphones" class="text-secondary mx-auto mb-2" style="width: 24px; height: 24px;"></i>
+                                            <div class="text-sm font-medium">Support</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- JavaScript for interactive tabs -->
+            <script>
+                document.addEventListener('DOMContentLoaded', function() {
+                    const tabs = document.querySelectorAll('.service-tab');
+                    const contents = document.querySelectorAll('.service-content');
+                    
+                    tabs.forEach(tab => {
+                        tab.addEventListener('click', function() {
+                            const service = this.dataset.service;
+                            
+                            // Remove active class from all tabs and contents
+                            tabs.forEach(t => {
+                                t.classList.remove('active');
+                                t.classList.remove('border-secondary');
+                                t.classList.add('border-gray-200');
+                            });
+                            contents.forEach(c => {
+                                c.classList.remove('active');
+                                c.classList.add('hidden');
+                            });
+                            
+                            // Add active class to clicked tab and corresponding content
+                            this.classList.add('active');
+                            this.classList.add('border-secondary');
+                            this.classList.remove('border-gray-200');
+                            document.getElementById(service + '-content').classList.remove('hidden');
+                            document.getElementById(service + '-content').classList.add('active');
+                        });
+                    });
+                });
+            </script>
+        </section>
+
+        <!-- DESTINATIONS MONDIALES SECTION -->
+        <section class="py-24 bg-gradient-to-br from-accent/5 via-background to-primary/5 relative overflow-hidden">
+            <!-- Animated world map background -->
+            <div class="absolute inset-0 opacity-5">
+                <div class="absolute top-1/4 left-1/4 w-32 h-32 bg-secondary/20 rounded-full animate-pulse"></div>
+                <div class="absolute top-1/2 right-1/3 w-24 h-24 bg-accent/20 rounded-full animate-pulse" style="animation-delay: 1s;"></div>
+                <div class="absolute bottom-1/3 left-1/2 w-20 h-20 bg-primary/20 rounded-full animate-pulse" style="animation-delay: 2s;"></div>
+            </div>
+
+            <div class="container mx-auto px-4 lg:px-8 relative z-10">
+                <!-- Section header -->
+                <div class="text-center mb-20">
+                    <div class="relative inline-block mb-8">
+                        <div class="absolute -inset-4 bg-accent/30 blur-xl rounded-full animate-pulse"></div>
+                        <div class="relative px-8 py-4 bg-white/95 backdrop-blur-sm rounded-full border border-white/40 shadow-xl">
+                            <span class="text-sm font-bold text-accent uppercase tracking-wider">🌍 Export Mondial</span>
+                        </div>
+                    </div>
+                    <h2 class="text-5xl md:text-6xl font-bold text-primary mb-6">
+                        Vos produits vers le <span class="text-secondary">monde entier</span>
+                    </h2>
+                    <p class="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
+                        <strong>3 continents</strong>, <strong>50+ pays</strong> de destination avec nos <strong>Incoterms flexibles</strong>
+                    </p>
+                </div>
+
+                <!-- World destinations showcase -->
+                <div class="max-w-7xl mx-auto">
+                    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-16">
+                        
+                        <!-- Amérique du Nord -->
+                        <div class="group relative">
+                            <div class="absolute inset-0 bg-gradient-to-br from-secondary/20 to-accent/20 rounded-[3rem] blur-xl group-hover:blur-2xl transition-all duration-500"></div>
+                            <div class="relative bg-white/95 backdrop-blur-xl rounded-[3rem] p-10 border border-white/50 shadow-2xl group-hover:scale-105 transition-transform duration-500">
+                                <!-- Flag and region -->
+                                <div class="text-center mb-8">
+                                    <div class="text-6xl mb-4">🇺🇸</div>
+                                    <h3 class="text-2xl font-bold text-primary mb-2">Amérique du Nord</h3>
+                                    <p class="text-secondary font-semibold">Marché Premium</p>
+                                </div>
+                                
+                                <!-- Countries -->
+                                <div class="space-y-4">
+                                    <div class="flex items-center gap-3 p-3 bg-secondary/5 rounded-xl">
+                                        <div class="text-2xl">🇺🇸</div>
+                                        <div>
+                                            <div class="font-bold text-primary">États-Unis</div>
+                                            <div class="text-sm text-muted-foreground">New York, Los Angeles, Miami</div>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center gap-3 p-3 bg-secondary/5 rounded-xl">
+                                        <div class="text-2xl">🇨🇦</div>
+                                        <div>
+                                            <div class="font-bold text-primary">Canada</div>
+                                            <div class="text-sm text-muted-foreground">Toronto, Vancouver, Montréal</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Stats -->
+                                <div class="mt-6 p-4 bg-secondary/10 rounded-2xl text-center">
+                                    <div class="text-2xl font-bold text-secondary mb-1">300+</div>
+                                    <div class="text-sm text-muted-foreground">Tonnes exportées/an</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Europe -->
+                        <div class="group relative">
+                            <div class="absolute inset-0 bg-gradient-to-br from-accent/20 to-primary/20 rounded-[3rem] blur-xl group-hover:blur-2xl transition-all duration-500"></div>
+                            <div class="relative bg-white/95 backdrop-blur-xl rounded-[3rem] p-10 border border-white/50 shadow-2xl group-hover:scale-105 transition-transform duration-500">
+                                <div class="text-center mb-8">
+                                    <div class="text-6xl mb-4">🇪🇺</div>
+                                    <h3 class="text-2xl font-bold text-primary mb-2">Europe</h3>
+                                    <p class="text-accent font-semibold">Marché Exigeant</p>
+                                </div>
+                                
+                                <div class="space-y-4">
+                                    <div class="flex items-center gap-3 p-3 bg-accent/5 rounded-xl">
+                                        <div class="text-2xl">🇫🇷</div>
+                                        <div>
+                                            <div class="font-bold text-primary">France</div>
+                                            <div class="text-sm text-muted-foreground">Paris, Marseille, Lyon</div>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center gap-3 p-3 bg-accent/5 rounded-xl">
+                                        <div class="text-2xl">🇩🇪</div>
+                                        <div>
+                                            <div class="font-bold text-primary">Allemagne</div>
+                                            <div class="text-sm text-muted-foreground">Hamburg, Berlin, Munich</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="mt-6 p-4 bg-accent/10 rounded-2xl text-center">
+                                    <div class="text-2xl font-bold text-accent mb-1">500+</div>
+                                    <div class="text-sm text-muted-foreground">Tonnes exportées/an</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Asie -->
+                        <div class="group relative">
+                            <div class="absolute inset-0 bg-gradient-to-br from-primary/20 to-secondary/20 rounded-[3rem] blur-xl group-hover:blur-2xl transition-all duration-500"></div>
+                            <div class="relative bg-white/95 backdrop-blur-xl rounded-[3rem] p-10 border border-white/50 shadow-2xl group-hover:scale-105 transition-transform duration-500">
+                                <div class="text-center mb-8">
+                                    <div class="text-6xl mb-4">🌏</div>
+                                    <h3 class="text-2xl font-bold text-primary mb-2">Asie</h3>
+                                    <p class="text-primary font-semibold">Marché Émergent</p>
+                                </div>
+                                
+                                <div class="space-y-4">
+                                    <div class="flex items-center gap-3 p-3 bg-primary/5 rounded-xl">
+                                        <div class="text-2xl">🇨🇳</div>
+                                        <div>
+                                            <div class="font-bold text-primary">Chine</div>
+                                            <div class="text-sm text-muted-foreground">Shanghai, Beijing, Guangzhou</div>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center gap-3 p-3 bg-primary/5 rounded-xl">
+                                        <div class="text-2xl">🇯🇵</div>
+                                        <div>
+                                            <div class="font-bold text-primary">Japon</div>
+                                            <div class="text-sm text-muted-foreground">Tokyo, Osaka, Yokohama</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="mt-6 p-4 bg-primary/10 rounded-2xl text-center">
+                                    <div class="text-2xl font-bold text-primary mb-1">200+</div>
+                                    <div class="text-sm text-muted-foreground">Tonnes exportées/an</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Incoterms section -->
+                    <div class="bg-white/95 backdrop-blur-xl rounded-[3rem] p-12 border border-white/50 shadow-2xl">
+                        <div class="text-center mb-10">
+                            <h3 class="text-3xl font-bold text-primary mb-4">Incoterms Flexibles</h3>
+                            <p class="text-muted-foreground text-lg">Adaptés à vos besoins commerciaux spécifiques</p>
+                        </div>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                            <!-- EXW -->
+                            <div class="group relative">
+                                <div class="absolute inset-0 bg-secondary/10 rounded-2xl group-hover:scale-105 transition-transform duration-300"></div>
+                                <div class="relative p-8 text-center">
+                                    <div class="w-16 h-16 bg-secondary/20 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                                        <span class="text-secondary font-bold text-lg">EXW</span>
+                                    </div>
+                                    <h4 class="text-xl font-bold text-primary mb-3">Ex Works</h4>
+                                    <p class="text-muted-foreground text-sm mb-4">Départ usine - Vous gérez le transport</p>
+                                    <div class="text-secondary font-semibold">Prix le plus compétitif</div>
+                                </div>
+                            </div>
+
+                            <!-- FOB -->
+                            <div class="group relative">
+                                <div class="absolute inset-0 bg-accent/10 rounded-2xl group-hover:scale-105 transition-transform duration-300"></div>
+                                <div class="relative p-8 text-center">
+                                    <div class="w-16 h-16 bg-accent/20 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                                        <span class="text-accent font-bold text-lg">FOB</span>
+                                    </div>
+                                    <h4 class="text-xl font-bold text-primary mb-3">Free On Board</h4>
+                                    <p class="text-muted-foreground text-sm mb-4">Franco à bord - Livraison au port</p>
+                                    <div class="text-accent font-semibold">Le plus populaire</div>
+                                </div>
+                            </div>
+
+                            <!-- CIF -->
+                            <div class="group relative">
+                                <div class="absolute inset-0 bg-primary/10 rounded-2xl group-hover:scale-105 transition-transform duration-300"></div>
+                                <div class="relative p-8 text-center">
+                                    <div class="w-16 h-16 bg-primary/20 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                                        <span class="text-primary font-bold text-sm">CIF</span>
+                                    </div>
+                                    <h4 class="text-xl font-bold text-primary mb-3">Cost Insurance Freight</h4>
+                                    <p class="text-muted-foreground text-sm mb-4">Tout inclus jusqu'à destination</p>
+                                    <div class="text-primary font-semibold">Service complet</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROCESSUS LOGISTIQUE SECTION -->
+        <section class="py-24 bg-gradient-to-br from-primary/5 via-background to-secondary/5 relative overflow-hidden">
+            <!-- Animated background elements -->
+            <div class="absolute top-20 left-20 w-32 h-32 bg-secondary/10 rounded-full animate-pulse"></div>
+            <div class="absolute bottom-20 right-20 w-24 h-24 bg-accent/10 rotate-45 animate-bounce" style="animation-delay: 1s; animation-duration: 3s;"></div>
+
+            <div class="container mx-auto px-4 lg:px-8 relative z-10">
+                <!-- Section header -->
+                <div class="text-center mb-20">
+                    <div class="relative inline-block mb-8">
+                        <div class="absolute -inset-3 bg-primary/20 blur-lg rounded-full animate-pulse"></div>
+                        <div class="relative px-6 py-3 bg-white/90 backdrop-blur-sm rounded-full border border-white/30">
+                            <span class="text-sm font-semibold text-primary">Processus maîtrisé</span>
+                        </div>
+                    </div>
+                    <h2 class="text-5xl md:text-6xl font-bold text-primary mb-6">
+                        De la récolte au <span class="text-secondary">port</span>
+                    </h2>
+                    <p class="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
+                        Notre expertise logistique garantit un acheminement fluide et sécurisé de vos produits
+                    </p>
+                </div>
+
+                <!-- Animated timeline -->
+                <div class="max-w-6xl mx-auto">
+                    <div class="relative">
+                        <!-- Flowing connection line -->
+                        <div class="hidden lg:block absolute top-1/2 left-0 right-0 h-0.5 bg-gradient-to-r from-secondary via-primary to-accent opacity-30 -translate-y-1/2"></div>
+                        <div class="hidden lg:block absolute top-1/2 left-0 w-0 h-0.5 bg-gradient-to-r from-secondary via-primary to-accent -translate-y-1/2 animate-flow"></div>
+
+                        <!-- Timeline steps -->
+                        <div class="grid grid-cols-1 lg:grid-cols-5 gap-8">
+                            
+                            <!-- Step 1: Collecte -->
+                            <div class="process-step opacity-0 translate-y-8" data-step="1">
+                                <div class="relative group">
+                                    <!-- Pulsing connection dot -->
+                                    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-4 h-4 bg-secondary rounded-full border-4 border-white shadow-lg z-10 hidden lg:block animate-pulse"></div>
+                                    
+                                    <!-- Card with enhanced styling -->
+                                    <div class="bg-white/90 backdrop-blur-sm rounded-3xl p-8 border border-white/50 shadow-xl hover:shadow-2xl hover:scale-105 transition-all duration-500 group-hover:bg-secondary/5">
+                                        <!-- Icon with glow effect -->
+                                        <div class="relative mx-auto mb-6 w-20 h-20">
+                                            <div class="absolute inset-0 bg-secondary/30 blur-md rounded-full group-hover:blur-lg transition-all duration-300"></div>
+                                            <div class="relative w-full h-full bg-secondary/20 rounded-2xl flex items-center justify-center group-hover:bg-secondary/30 transition-colors duration-300">
+                                                <i data-lucide="package" class="text-secondary" style="width: 32px; height: 32px;"></i>
+                                            </div>
+                                        </div>
+                                        
+                                        <!-- Step number -->
+                                        <div class="w-8 h-8 bg-secondary rounded-full text-white flex items-center justify-center mx-auto mb-4 font-bold text-sm">1</div>
+                                        
+                                        <h3 class="text-xl font-bold text-primary mb-3">Collecte Expertisée</h3>
+                                        <p class="text-muted-foreground text-sm leading-relaxed">
+                                            Récupération minutieuse chez nos <strong>producteurs partenaires</strong> avec contrôle qualité rigoureux
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Step 2: Conditionnement -->
+                            <div class="process-step opacity-0 translate-y-8" data-step="2" style="animation-delay: 0.2s;">
+                                <div class="relative group lg:mt-12">
+                                    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-4 h-4 bg-accent rounded-full border-4 border-white shadow-lg z-10 hidden lg:block animate-pulse" style="animation-delay: 0.5s;"></div>
+                                    
+                                    <div class="bg-white/90 backdrop-blur-sm rounded-3xl p-8 border border-white/50 shadow-xl hover:shadow-2xl hover:scale-105 transition-all duration-500 group-hover:bg-accent/5">
+                                        <div class="relative mx-auto mb-6 w-20 h-20">
+                                            <div class="absolute inset-0 bg-accent/30 blur-md rounded-full group-hover:blur-lg transition-all duration-300"></div>
+                                            <div class="relative w-full h-full bg-accent/20 rounded-2xl flex items-center justify-center group-hover:bg-accent/30 transition-colors duration-300">
+                                                <i data-lucide="box" class="text-accent" style="width: 32px; height: 32px;"></i>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="w-8 h-8 bg-accent rounded-full text-white flex items-center justify-center mx-auto mb-4 font-bold text-sm">2</div>
+                                        
+                                        <h3 class="text-xl font-bold text-primary mb-3">Conditionnement Pro</h3>
+                                        <p class="text-muted-foreground text-sm leading-relaxed">
+                                            Emballage selon les <strong>normes internationales</strong> pour préserver la qualité durant le transport
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Step 3: Documentation -->
+                            <div class="process-step opacity-0 translate-y-8" data-step="3" style="animation-delay: 0.4s;">
+                                <div class="relative group">
+                                    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-4 h-4 bg-primary rounded-full border-4 border-white shadow-lg z-10 hidden lg:block animate-pulse" style="animation-delay: 1s;"></div>
+                                    
+                                    <div class="bg-white/90 backdrop-blur-sm rounded-3xl p-8 border border-white/50 shadow-xl hover:shadow-2xl hover:scale-105 transition-all duration-500 group-hover:bg-primary/5">
+                                        <div class="relative mx-auto mb-6 w-20 h-20">
+                                            <div class="absolute inset-0 bg-primary/30 blur-md rounded-full group-hover:blur-lg transition-all duration-300"></div>
+                                            <div class="relative w-full h-full bg-primary/20 rounded-2xl flex items-center justify-center group-hover:bg-primary/30 transition-colors duration-300">
+                                                <i data-lucide="file-check" class="text-primary" style="width: 32px; height: 32px;"></i>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="w-8 h-8 bg-primary rounded-full text-white flex items-center justify-center mx-auto mb-4 font-bold text-sm">3</div>
+                                        
+                                        <h3 class="text-xl font-bold text-primary mb-3">Documentation Complète</h3>
+                                        <p class="text-muted-foreground text-sm leading-relaxed">
+                                            Préparation de <strong>tous les certificats</strong> : origine, phytosanitaires, conformité export
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Step 4: Transport -->
+                            <div class="process-step opacity-0 translate-y-8" data-step="4" style="animation-delay: 0.6s;">
+                                <div class="relative group lg:mt-12">
+                                    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-4 h-4 bg-secondary rounded-full border-4 border-white shadow-lg z-10 hidden lg:block animate-pulse" style="animation-delay: 1.5s;"></div>
+                                    
+                                    <div class="bg-white/90 backdrop-blur-sm rounded-3xl p-8 border border-white/50 shadow-xl hover:shadow-2xl hover:scale-105 transition-all duration-500 group-hover:bg-secondary/5">
+                                        <div class="relative mx-auto mb-6 w-20 h-20">
+                                            <div class="absolute inset-0 bg-secondary/30 blur-md rounded-full group-hover:blur-lg transition-all duration-300"></div>
+                                            <div class="relative w-full h-full bg-secondary/20 rounded-2xl flex items-center justify-center group-hover:bg-secondary/30 transition-colors duration-300">
+                                                <i data-lucide="truck" class="text-secondary" style="width: 32px; height: 32px;"></i>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="w-8 h-8 bg-secondary rounded-full text-white flex items-center justify-center mx-auto mb-4 font-bold text-sm">4</div>
+                                        
+                                        <h3 class="text-xl font-bold text-primary mb-3">Transport Sécurisé</h3>
+                                        <p class="text-muted-foreground text-sm leading-relaxed">
+                                            Acheminement avec notre <strong>flotte moderne</strong> et suivi GPS temps réel jusqu'au port
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Step 5: Livraison -->
+                            <div class="process-step opacity-0 translate-y-8" data-step="5" style="animation-delay: 0.8s;">
+                                <div class="relative group">
+                                    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-4 h-4 bg-accent rounded-full border-4 border-white shadow-lg z-10 hidden lg:block animate-pulse" style="animation-delay: 2s;"></div>
+                                    
+                                    <div class="bg-white/90 backdrop-blur-sm rounded-3xl p-8 border border-white/50 shadow-xl hover:shadow-2xl hover:scale-105 transition-all duration-500 group-hover:bg-accent/5">
+                                        <div class="relative mx-auto mb-6 w-20 h-20">
+                                            <div class="absolute inset-0 bg-accent/30 blur-md rounded-full group-hover:blur-lg transition-all duration-300"></div>
+                                            <div class="relative w-full h-full bg-accent/20 rounded-2xl flex items-center justify-center group-hover:bg-accent/30 transition-colors duration-300">
+                                                <i data-lucide="ship" class="text-accent" style="width: 32px; height: 32px;"></i>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="w-8 h-8 bg-accent rounded-full text-white flex items-center justify-center mx-auto mb-4 font-bold text-sm">5</div>
+                                        
+                                        <h3 class="text-xl font-bold text-primary mb-3">Livraison Confirmée</h3>
+                                        <p class="text-muted-foreground text-sm leading-relaxed">
+                                            Réception garantie au port avec <strong>confirmation de livraison</strong> et suivi jusqu'au bout
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CSS animations -->
+            <style>
+                @keyframes flow {
+                    0% { width: 0%; }
+                    100% { width: 100%; }
+                }
+                
+                .animate-flow {
+                    animation: flow 3s ease-in-out infinite;
+                }
+                
+                .process-step {
+                    transition: all 0.8s ease-out;
+                }
+                
+                .process-step.animate-in {
+                    opacity: 1;
+                    transform: translateY(0);
+                }
+            </style>
+
+            <!-- JavaScript for scroll animations -->
+            <script>
+                document.addEventListener('DOMContentLoaded', function() {
+                    const processSteps = document.querySelectorAll('.process-step');
+                    
+                    const observer = new IntersectionObserver((entries) => {
+                        entries.forEach((entry, index) => {
+                            if (entry.isIntersecting) {
+                                setTimeout(() => {
+                                    entry.target.classList.add('animate-in');
+                                }, index * 200);
+                            }
+                        });
+                    }, {
+                        threshold: 0.1,
+                        rootMargin: '0px 0px -50px 0px'
+                    });
+                    
+                    processSteps.forEach(step => {
+                        observer.observe(step);
+                    });
+                });
+            </script>
+        </section>
+
+        <!-- PORTS COUVERTS SECTION -->
+        <section class="py-24 bg-gradient-to-br from-secondary/5 via-background to-accent/5 relative overflow-hidden">
+            <!-- Maritime background elements -->
+            <div class="absolute top-0 left-0 w-full h-full opacity-5">
+                <div class="absolute top-1/4 left-1/4 w-40 h-40 bg-secondary/20 rounded-full animate-pulse"></div>
+                <div class="absolute bottom-1/4 right-1/4 w-32 h-32 bg-accent/20 rounded-full animate-pulse" style="animation-delay: 1.5s;"></div>
+                <div class="absolute top-1/2 right-1/2 w-24 h-24 bg-primary/20 rounded-full animate-pulse" style="animation-delay: 3s;"></div>
+            </div>
+
+            <div class="container mx-auto px-4 lg:px-8 relative z-10">
+                <!-- Section header -->
+                <div class="text-center mb-20">
+                    <div class="relative inline-block mb-8">
+                        <div class="absolute -inset-4 bg-secondary/30 blur-xl rounded-full animate-pulse"></div>
+                        <div class="relative px-8 py-4 bg-white/95 backdrop-blur-sm rounded-full border border-white/40 shadow-xl">
+                            <span class="text-sm font-bold text-secondary uppercase tracking-wider">⚓ Réseau Portuaire</span>
+                        </div>
+                    </div>
+                    <h2 class="text-5xl md:text-6xl font-bold text-primary mb-6">
+                        4 Ports <span class="text-secondary">Stratégiques</span>
+                    </h2>
+                    <p class="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
+                        <strong>Accès direct</strong> aux principales plateformes logistiques d'Afrique de l'Ouest
+                    </p>
+                </div>
+
+                <!-- Ports showcase -->
+                <div class="max-w-7xl mx-auto">
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                        
+                        <!-- Tema - Featured port -->
+                        <div class="lg:row-span-2 group relative">
+                            <div class="absolute inset-0 bg-gradient-to-br from-secondary/20 to-accent/20 rounded-[3rem] blur-xl group-hover:blur-2xl transition-all duration-500"></div>
+                            <div class="relative bg-white/95 backdrop-blur-xl rounded-[3rem] overflow-hidden border border-white/50 shadow-2xl group-hover:scale-105 transition-transform duration-500">
+                                <!-- Port image placeholder -->
+                                <div class="h-64 bg-gradient-to-br from-secondary/20 to-secondary/10 relative overflow-hidden">
+                                    <div class="absolute inset-0 flex items-center justify-center">
+                                        <div class="text-8xl opacity-30">🚢</div>
+                                    </div>
+                                    <div class="absolute top-4 left-4">
+                                        <div class="bg-white/90 backdrop-blur-sm rounded-full px-4 py-2 flex items-center gap-2">
+                                            <div class="text-2xl">🇬🇭</div>
+                                            <span class="font-bold text-primary">Ghana</span>
+                                        </div>
+                                    </div>
+                                    <div class="absolute bottom-4 right-4">
+                                        <div class="bg-secondary/20 backdrop-blur-sm rounded-full px-3 py-1">
+                                            <span class="text-secondary font-bold text-sm">Port Principal</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="p-8">
+                                    <h3 class="text-3xl font-bold text-primary mb-4">Port de Tema</h3>
+                                    <p class="text-muted-foreground mb-6 leading-relaxed">
+                                        <strong>Plus grand port du Ghana</strong>, infrastructure moderne avec capacité de traitement 
+                                        de containers élevée. Accès direct aux marchés européens et américains.
+                                    </p>
+                                    
+                                    <!-- Port stats -->
+                                    <div class="grid grid-cols-2 gap-4">
+                                        <div class="bg-secondary/5 rounded-2xl p-4 text-center">
+                                            <div class="text-2xl font-bold text-secondary mb-1">1.2M</div>
+                                            <div class="text-xs text-muted-foreground">TEU/an</div>
+                                        </div>
+                                        <div class="bg-accent/5 rounded-2xl p-4 text-center">
+                                            <div class="text-2xl font-bold text-accent mb-1">24h</div>
+                                            <div class="text-xs text-muted-foreground">Opérationnel</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Other ports -->
+                        <div class="space-y-6">
+                            
+                            <!-- Abidjan -->
+                            <div class="group relative">
+                                <div class="absolute inset-0 bg-gradient-to-r from-accent/20 to-primary/20 rounded-3xl blur-lg group-hover:blur-xl transition-all duration-300"></div>
+                                <div class="relative bg-white/95 backdrop-blur-xl rounded-3xl overflow-hidden border border-white/50 shadow-xl">
+                                    <div class="flex">
+                                        <!-- Port image -->
+                                        <div class="w-32 h-32 bg-gradient-to-br from-accent/20 to-accent/10 flex items-center justify-center">
+                                            <div class="text-4xl opacity-50">🏗️</div>
+                                        </div>
+                                        
+                                        <!-- Content -->
+                                        <div class="flex-1 p-6">
+                                            <div class="flex items-center gap-3 mb-3">
+                                                <div class="text-2xl">🇨🇮</div>
+                                                <h3 class="text-xl font-bold text-primary">Port d'Abidjan</h3>
+                                            </div>
+                                            <p class="text-muted-foreground text-sm mb-3">
+                                                <strong>Hub régional</strong> de la Côte d'Ivoire, excellent pour les marchés européens
+                                            </p>
+                                            <div class="flex gap-2">
+                                                <div class="bg-accent/10 rounded-lg px-3 py-1">
+                                                    <span class="text-accent font-semibold text-xs">900K TEU</span>
+                                                </div>
+                                                <div class="bg-primary/10 rounded-lg px-3 py-1">
+                                                    <span class="text-primary font-semibold text-xs">Zone franche</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Lomé -->
+                            <div class="group relative">
+                                <div class="absolute inset-0 bg-gradient-to-r from-primary/20 to-secondary/20 rounded-3xl blur-lg group-hover:blur-xl transition-all duration-300"></div>
+                                <div class="relative bg-white/95 backdrop-blur-xl rounded-3xl overflow-hidden border border-white/50 shadow-xl">
+                                    <div class="flex">
+                                        <div class="w-32 h-32 bg-gradient-to-br from-primary/20 to-primary/10 flex items-center justify-center">
+                                            <div class="text-4xl opacity-50">⚓</div>
+                                        </div>
+                                        
+                                        <div class="flex-1 p-6">
+                                            <div class="flex items-center gap-3 mb-3">
+                                                <div class="text-2xl">🇹🇬</div>
+                                                <h3 class="text-xl font-bold text-primary">Port de Lomé</h3>
+                                            </div>
+                                            <p class="text-muted-foreground text-sm mb-3">
+                                                <strong>Port en eau profonde</strong> du Togo, idéal pour les gros tonnages
+                                            </p>
+                                            <div class="flex gap-2">
+                                                <div class="bg-primary/10 rounded-lg px-3 py-1">
+                                                    <span class="text-primary font-semibold text-xs">1.5M TEU</span>
+                                                </div>
+                                                <div class="bg-secondary/10 rounded-lg px-3 py-1">
+                                                    <span class="text-secondary font-semibold text-xs">Eau profonde</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Cotonou -->
+                            <div class="group relative">
+                                <div class="absolute inset-0 bg-gradient-to-r from-secondary/20 to-accent/20 rounded-3xl blur-lg group-hover:blur-xl transition-all duration-300"></div>
+                                <div class="relative bg-white/95 backdrop-blur-xl rounded-3xl overflow-hidden border border-white/50 shadow-xl">
+                                    <div class="flex">
+                                        <div class="w-32 h-32 bg-gradient-to-br from-secondary/20 to-secondary/10 flex items-center justify-center">
+                                            <div class="text-4xl opacity-50">🌊</div>
+                                        </div>
+                                        
+                                        <div class="flex-1 p-6">
+                                            <div class="flex items-center gap-3 mb-3">
+                                                <div class="text-2xl">🇧🇯</div>
+                                                <h3 class="text-xl font-bold text-primary">Port de Cotonou</h3>
+                                            </div>
+                                            <p class="text-muted-foreground text-sm mb-3">
+                                                <strong>Porte d'entrée</strong> du Bénin vers les pays enclavés du Sahel
+                                            </p>
+                                            <div class="flex gap-2">
+                                                <div class="bg-secondary/10 rounded-lg px-3 py-1">
+                                                    <span class="text-secondary font-semibold text-xs">600K TEU</span>
+                                                </div>
+                                                <div class="bg-accent/10 rounded-lg px-3 py-1">
+                                                    <span class="text-accent font-semibold text-xs">Transit Sahel</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Network advantages -->
+                    <div class="mt-16 bg-white/95 backdrop-blur-xl rounded-[3rem] p-12 border border-white/50 shadow-2xl">
+                        <div class="text-center mb-10">
+                            <h3 class="text-3xl font-bold text-primary mb-4">Avantages de Notre Réseau</h3>
+                            <p class="text-muted-foreground text-lg">Couverture complète de l'Afrique de l'Ouest</p>
+                        </div>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                            <div class="text-center p-6 bg-secondary/5 rounded-2xl">
+                                <div class="w-16 h-16 bg-secondary/20 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                                    <i data-lucide="clock" class="text-secondary" style="width: 32px; height: 32px;"></i>
+                                </div>
+                                <h4 class="font-bold text-primary mb-2">Délais Optimisés</h4>
+                                <p class="text-sm text-muted-foreground">Choix du port le plus rapide selon destination</p>
+                            </div>
+                            
+                            <div class="text-center p-6 bg-accent/5 rounded-2xl">
+                                <div class="w-16 h-16 bg-accent/20 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                                    <i data-lucide="dollar-sign" class="text-accent" style="width: 32px; height: 32px;"></i>
+                                </div>
+                                <h4 class="font-bold text-primary mb-2">Coûts Maîtrisés</h4>
+                                <p class="text-sm text-muted-foreground">Tarifs négociés avec tous les ports</p>
+                            </div>
+                            
+                            <div class="text-center p-6 bg-primary/5 rounded-2xl">
+                                <div class="w-16 h-16 bg-primary/20 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                                    <i data-lucide="shield-check" class="text-primary" style="width: 32px; height: 32px;"></i>
+                                </div>
+                                <h4 class="font-bold text-primary mb-2">Sécurité Garantie</h4>
+                                <p class="text-sm text-muted-foreground">Partenariats établis et procédures rodées</p>
+                            </div>
+                            
+                            <div class="text-center p-6 bg-secondary/5 rounded-2xl">
+                                <div class="w-16 h-16 bg-secondary/20 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                                    <i data-lucide="zap" class="text-secondary" style="width: 32px; height: 32px;"></i>
+                                </div>
+                                <h4 class="font-bold text-primary mb-2">Flexibilité Totale</h4>
+                                <p class="text-sm text-muted-foreground">Adaptation selon contraintes et urgences</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- POURQUOI NOUS CHOISIR SECTION -->
+        <section class="py-24 bg-gradient-to-br from-primary/10 via-background to-accent/10 relative overflow-hidden">
+            <!-- Dynamic background elements -->
+            <div class="absolute top-0 right-0 w-96 h-96 bg-secondary/5 rounded-full blur-3xl animate-pulse"></div>
+            <div class="absolute bottom-0 left-0 w-80 h-80 bg-primary/5 rounded-full blur-2xl animate-bounce" style="animation-duration: 4s;"></div>
+            
+            <div class="container mx-auto px-4 lg:px-8 relative z-10">
+                <!-- Powerful section header -->
+                <div class="text-center mb-20">
+                    <div class="relative inline-block mb-8">
+                        <div class="absolute -inset-4 bg-primary/30 blur-xl rounded-full animate-pulse"></div>
+                        <div class="relative px-8 py-4 bg-white/95 backdrop-blur-sm rounded-full border border-white/40 shadow-xl">
+                            <span class="text-sm font-bold text-primary uppercase tracking-wider">🏆 Leader Logistique</span>
+                        </div>
+                    </div>
+                    <h2 class="text-5xl md:text-7xl font-bold text-primary mb-6 leading-tight">
+                        Votre <span class="text-secondary">succès</span> garanti
+                    </h2>
+                    <p class="text-2xl text-muted-foreground max-w-4xl mx-auto leading-relaxed font-medium">
+                        <strong>Plus de 1000 tonnes</strong> exportées avec succès. 
+                        <strong>Zéro retard</strong> sur nos livraisons. 
+                        <strong>100% de satisfaction</strong> client.
+                    </p>
+                </div>
+
+                <!-- Compelling advantages with results -->
+                <div class="max-w-7xl mx-auto">
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-16">
+                        
+                        <!-- Left: Main value proposition -->
+                        <div class="relative">
+                            <div class="absolute inset-0 bg-gradient-to-br from-secondary/20 to-primary/20 rounded-[3rem] blur-xl"></div>
+                            <div class="relative bg-white/95 backdrop-blur-xl rounded-[3rem] p-12 border border-white/50 shadow-2xl">
+                                <div class="flex items-center gap-4 mb-8">
+                                    <div class="w-20 h-20 bg-secondary/20 rounded-2xl flex items-center justify-center">
+                                        <i data-lucide="trophy" class="text-secondary" style="width: 40px; height: 40px;"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-3xl font-bold text-primary">N°1 en Afrique de l'Ouest</h3>
+                                        <p class="text-secondary font-semibold">Pour l'export agricole</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="space-y-6">
+                                    <div class="flex items-center gap-4 p-4 bg-secondary/5 rounded-2xl">
+                                        <div class="w-12 h-12 bg-secondary/20 rounded-xl flex items-center justify-center">
+                                            <span class="text-secondary font-bold text-lg">15+</span>
+                                        </div>
+                                        <div>
+                                            <div class="font-bold text-primary">Camions modernes</div>
+                                            <div class="text-sm text-muted-foreground">Flotte en expansion continue</div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="flex items-center gap-4 p-4 bg-accent/5 rounded-2xl">
+                                        <div class="w-12 h-12 bg-accent/20 rounded-xl flex items-center justify-center">
+                                            <span class="text-accent font-bold text-lg">4</span>
+                                        </div>
+                                        <div>
+                                            <div class="font-bold text-primary">Ports stratégiques</div>
+                                            <div class="text-sm text-muted-foreground">Tema, Abidjan, Lomé, Cotonou</div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="flex items-center gap-4 p-4 bg-primary/5 rounded-2xl">
+                                        <div class="w-12 h-12 bg-primary/20 rounded-xl flex items-center justify-center">
+                                            <span class="text-primary font-bold text-lg">24/7</span>
+                                        </div>
+                                        <div>
+                                            <div class="font-bold text-primary">Suivi GPS temps réel</div>
+                                            <div class="text-sm text-muted-foreground">Transparence totale</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Right: Competitive advantages -->
+                        <div class="space-y-8">
+                            
+                            <!-- Expertise -->
+                            <div class="group relative">
+                                <div class="absolute inset-0 bg-gradient-to-r from-secondary/10 to-accent/10 rounded-3xl group-hover:scale-105 transition-transform duration-300"></div>
+                                <div class="relative bg-white/90 backdrop-blur-sm rounded-3xl p-8 border border-white/40">
+                                    <div class="flex items-start gap-6">
+                                        <div class="w-16 h-16 bg-secondary/20 rounded-2xl flex items-center justify-center flex-shrink-0">
+                                            <i data-lucide="award" class="text-secondary" style="width: 32px; height: 32px;"></i>
+                                        </div>
+                                        <div>
+                                            <h4 class="text-2xl font-bold text-primary mb-3">Expertise Inégalée</h4>
+                                            <p class="text-muted-foreground leading-relaxed">
+                                                <strong>Années d'expérience</strong> dans l'export agricole. 
+                                                Connaissance parfaite des réglementations et marchés d'Afrique de l'Ouest.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Fiabilité -->
+                            <div class="group relative">
+                                <div class="absolute inset-0 bg-gradient-to-r from-accent/10 to-primary/10 rounded-3xl group-hover:scale-105 transition-transform duration-300"></div>
+                                <div class="relative bg-white/90 backdrop-blur-sm rounded-3xl p-8 border border-white/40">
+                                    <div class="flex items-start gap-6">
+                                        <div class="w-16 h-16 bg-accent/20 rounded-2xl flex items-center justify-center flex-shrink-0">
+                                            <i data-lucide="shield-check" class="text-accent" style="width: 32px; height: 32px;"></i>
+                                        </div>
+                                        <div>
+                                            <h4 class="text-2xl font-bold text-primary mb-3">Fiabilité Absolue</h4>
+                                            <p class="text-muted-foreground leading-relaxed">
+                                                <strong>Zéro retard</strong> sur nos livraisons. 
+                                                Engagement ferme sur les délais avec garantie de livraison.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Service premium -->
+                            <div class="group relative">
+                                <div class="absolute inset-0 bg-gradient-to-r from-primary/10 to-secondary/10 rounded-3xl group-hover:scale-105 transition-transform duration-300"></div>
+                                <div class="relative bg-white/90 backdrop-blur-sm rounded-3xl p-8 border border-white/40">
+                                    <div class="flex items-start gap-6">
+                                        <div class="w-16 h-16 bg-primary/20 rounded-2xl flex items-center justify-center flex-shrink-0">
+                                            <i data-lucide="star" class="text-primary" style="width: 32px; height: 32px;"></i>
+                                        </div>
+                                        <div>
+                                            <h4 class="text-2xl font-bold text-primary mb-3">Service Premium</h4>
+                                            <p class="text-muted-foreground leading-relaxed">
+                                                <strong>Interlocuteur dédié</strong> pour chaque client. 
+                                                Suivi personnalisé et transparent de A à Z.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Social proof section -->
+                    <div class="bg-white/95 backdrop-blur-xl rounded-[3rem] p-12 border border-white/50 shadow-2xl">
+                        <div class="text-center mb-8">
+                            <h3 class="text-3xl font-bold text-primary mb-4">Ils nous font confiance</h3>
+                            <p class="text-muted-foreground text-lg">Rejoignez les centaines d'exportateurs qui ont choisi D&S Trading</p>
+                        </div>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                            <div class="text-center p-6 bg-secondary/5 rounded-2xl">
+                                <div class="text-4xl font-bold text-secondary mb-2">1000+</div>
+                                <div class="text-primary font-semibold mb-1">Tonnes exportées</div>
+                                <div class="text-sm text-muted-foreground">En 2024</div>
+                            </div>
+                            
+                            <div class="text-center p-6 bg-accent/5 rounded-2xl">
+                                <div class="text-4xl font-bold text-accent mb-2">100%</div>
+                                <div class="text-primary font-semibold mb-1">Satisfaction client</div>
+                                <div class="text-sm text-muted-foreground">Aucune réclamation</div>
+                            </div>
+                            
+                            <div class="text-center p-6 bg-primary/5 rounded-2xl">
+                                <div class="text-4xl font-bold text-primary mb-2">< 24h</div>
+                                <div class="text-primary font-semibold mb-1">Temps de réponse</div>
+                                <div class="text-sm text-muted-foreground">Service réactif</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA FINAL SECTION -->
+        <section class="py-32 bg-background relative overflow-hidden">
+            <!-- Geometric elements -->
+            <div class="absolute top-0 left-0 w-96 h-96 bg-secondary/5 rounded-full blur-3xl"></div>
+            <div class="absolute bottom-0 right-0 w-96 h-96 bg-accent/5 rounded-full blur-3xl"></div>
+
+            <div class="container mx-auto px-4 lg:px-8 relative z-10">
+                <div class="max-w-5xl mx-auto">
+                    <div class="glass rounded-[3rem] p-12 md:p-20 backdrop-blur-xl border border-white/20 hover:scale-[1.02] transition-transform duration-300">
+                        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                            <!-- Content -->
+                            <div>
+                                <h2 class="text-4xl md:text-5xl font-bold mb-6 text-primary text-balance">
+                                    Besoin d'une solution <span class="text-secondary">logistique</span> ?
+                                </h2>
+                                <p class="text-xl mb-8 text-muted-foreground leading-relaxed">
+                                    Discutons de vos besoins en transport et logistique pour vos exportations agricoles.
+                                </p>
+                                <a href="contact.html" class="bg-secondary/10 hover:bg-secondary/20 text-secondary text-lg rounded-full px-10 py-4 font-semibold transition-colors duration-300 inline-flex items-center gap-2 border border-secondary/20">
+                                    Contactez-nous
+                                    <i data-lucide="message-circle" style="width: 20px; height: 20px;"></i>
+                                </a>
+                            </div>
+                            
+                            <!-- Stats -->
+                            <div class="relative">
+                                <div class="absolute -top-6 -right-6 w-32 h-32 bg-secondary/10 rounded-[2rem]"></div>
+                                <div class="absolute -bottom-6 -left-6 w-32 h-32 bg-accent/10 rounded-[2rem]"></div>
+                                <div class="bg-secondary/5 rounded-[2.5rem] p-8 border border-secondary/20 relative">
+                                    <div class="space-y-6">
+                                        <div class="flex items-center justify-between p-4 bg-background/50 rounded-2xl">
+                                            <span class="text-muted-foreground">Réponse rapide</span>
+                                            <span class="text-2xl font-bold text-secondary">< 24h</span>
+                                        </div>
+                                        <div class="flex items-center justify-between p-4 bg-background/50 rounded-2xl">
+                                            <span class="text-muted-foreground">Devis gratuit</span>
+                                            <span class="text-2xl font-bold text-secondary">0€</span>
+                                        </div>
+                                        <div class="flex items-center justify-between p-4 bg-background/50 rounded-2xl">
+                                            <span class="text-muted-foreground">Satisfaction</span>
+                                            <span class="text-2xl font-bold text-secondary">100%</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-primary text-primary-foreground">
+        <div class="container mx-auto px-4 lg:px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+                <!-- Company Info -->
+                <div>
+                    <h3 class="text-2xl font-bold mb-4 font-serif">D&S TRADING</h3>
+                    <p class="text-sm leading-relaxed opacity-90 mb-4">
+                        Valoriser les richesses agricoles d'Afrique de l'Ouest avec rigueur et transparence.
+                    </p>
+                    <div class="space-y-2 text-sm">
+                        <p>IFU N° 00284731L</p>
+                        <p>RCCM N° BFBBD012025B1202218</p>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Liens rapides</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="index.html" class="hover:text-secondary transition-colors duration-300">Accueil</a></li>
+                        <li><a href="about.html" class="hover:text-secondary transition-colors duration-300">À propos</a></li>
+                        <li><a href="products.html" class="hover:text-secondary transition-colors duration-300">Produits</a></li>
+                        <li><a href="services.html" class="hover:text-secondary transition-colors duration-300">Services</a></li>
+                        <li><a href="contact.html" class="hover:text-secondary transition-colors duration-300">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Contact</h4>
+                    <div class="space-y-2 text-sm">
+                        <p class="flex items-center gap-2">
+                            <i data-lucide="map-pin" style="width: 16px; height: 16px;"></i>
+                            Bobo-Dioulasso, Burkina Faso
+                        </p>
+                        <p class="flex items-center gap-2">
+                            <i data-lucide="phone" style="width: 16px; height: 16px;"></i>
+                            +226 60-90-95-95
+                        </p>
+                        <p class="flex items-center gap-2">
+                            <i data-lucide="phone" style="width: 16px; height: 16px;"></i>
+                            +226 74-36-75-35
+                        </p>
+                        <p class="flex items-center gap-2">
+                            <i data-lucide="mail" style="width: 16px; height: 16px;"></i>
+                            contact@dstradinggroup.com
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Bar -->
+            <div class="border-t border-primary-foreground/20 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-sm opacity-80">
+                    © 2024 D&S TRADING and Services SARL. Tous droits réservés.
+                </p>
+                <div class="flex gap-4">
+                    <a href="#" class="text-sm hover:text-secondary transition-colors duration-300">Mentions légales</a>
+                    <a href="#" class="text-sm hover:text-secondary transition-colors duration-300">Confidentialité</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="assets/js/main.js"></script>
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+        
+        // Initialize D&S Trading
+        document.addEventListener('DOMContentLoaded', function() {
+            new DSTrading();
+        });
+    </script>
+</body>
+</html>
