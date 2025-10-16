@@ -1,18 +1,20 @@
 <!DOCTYPE html>
 <html lang="fr" class="font-poppins font-lato">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>À propos - D&S TRADING and Services SARL</title>
-    <meta name="description" content="Découvrez l'histoire de D&S TRADING, notre mission et nos valeurs. Ancrés en Afrique, connectés au monde pour valoriser les richesses agricoles.">
+    <meta name="description"
+        content="Découvrez l'histoire de D&S TRADING, notre mission et nos valeurs. Ancrés en Afrique, connectés au monde pour valoriser les richesses agricoles.">
     <meta name="keywords" content="à propos, D&S TRADING, histoire, mission, valeurs, Burkina Faso, export agricole">
-    
+
     <!-- Favicon -->
     <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
-    
+
     <!-- Local Fonts -->
     <link rel="stylesheet" href="assets/fonts/local-fonts.css">
-    
+
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 
     <style type="text/tailwindcss">
@@ -68,52 +70,11 @@
           --animate-fade-in-up: fade-in-up 0.8s ease-out 0.2s both;
         }
       </style>
-      
-    
-    <!-- Custom Styles -->
-    <style>
-        .glass {
-            background: rgba(255, 255, 255, 0.7);
-            backdrop-filter: blur(10px);
-            -webkit-backdrop-filter: blur(10px);
-            border: 1px solid rgba(255, 255, 255, 0.3);
-        }
-        
-        .glass-dark {
-            background: rgba(90, 56, 37, 0.7);
-            backdrop-filter: blur(10px);
-            -webkit-backdrop-filter: blur(10px);
-            border: 1px solid rgba(212, 160, 23, 0.2);
-        }
-        
-        .glass-secondary {
-            background: rgba(212, 160, 23, 0.7);
-            backdrop-filter: blur(10px);
-            -webkit-backdrop-filter: blur(10px);
-            border: 1px solid rgba(212, 160, 23, 0.2);
-        }
-        .clip-diagonal-left {
-            clip-path: polygon(20% 0, 100% 0, 100% 100%, 0 100%);
-        }
-        
-        @media (max-width: 1024px) {
-            .clip-diagonal-left {
-                clip-path: none;
-            }
-        }
-        
-        body {
-            font-family: 'Lato', sans-serif;
-        }
-        
-        h1, h2, h3, h4, h5, h6 {
-            font-family: 'Poppins', sans-serif;
-        }
-    </style>
-    
+    <link rel="stylesheet" href="assets/css/theme.css">
     <!-- Lucide Icons CDN -->
     <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
 </head>
+
 <body>
     <!-- NAVIGATION -->
     <nav class="fixed top-6 left-1/2 -translate-x-1/2 z-50 transition-all duration-500" id="navigation">
@@ -126,23 +87,32 @@
 
                 <!-- Desktop Navigation -->
                 <div class="hidden lg:flex items-center gap-6">
-                    <a href="index.html" class="text-foreground hover:text-secondary transition-colors duration-300 font-medium whitespace-nowrap relative group">
+                    <a href="index.html"
+                        class="text-foreground hover:text-secondary transition-colors duration-300 font-medium whitespace-nowrap relative group">
                         Accueil
-                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-secondary transition-all duration-300 group-hover:w-full"></span>
+                        <span
+                            class="absolute -bottom-1 left-0 w-0 h-0.5 bg-secondary transition-all duration-300 group-hover:w-full"></span>
                     </a>
-                    <a href="about.html" class="text-secondary transition-colors duration-300 font-medium whitespace-nowrap relative group">
+                    <a href="about.html"
+                        class="text-secondary transition-colors duration-300 font-medium whitespace-nowrap relative group">
                         À propos
-                        <span class="absolute -bottom-1 left-0 w-full h-0.5 bg-secondary transition-all duration-300"></span>
+                        <span
+                            class="absolute -bottom-1 left-0 w-full h-0.5 bg-secondary transition-all duration-300"></span>
                     </a>
-                    <a href="products.html" class="text-foreground hover:text-secondary transition-colors duration-300 font-medium whitespace-nowrap relative group">
+                    <a href="products.html"
+                        class="text-foreground hover:text-secondary transition-colors duration-300 font-medium whitespace-nowrap relative group">
                         Produits
-                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-secondary transition-all duration-300 group-hover:w-full"></span>
+                        <span
+                            class="absolute -bottom-1 left-0 w-0 h-0.5 bg-secondary transition-all duration-300 group-hover:w-full"></span>
                     </a>
-                    <a href="services.html" class="text-foreground hover:text-secondary transition-colors duration-300 font-medium whitespace-nowrap relative group">
+                    <a href="services.html"
+                        class="text-foreground hover:text-secondary transition-colors duration-300 font-medium whitespace-nowrap relative group">
                         Services
-                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-secondary transition-all duration-300 group-hover:w-full"></span>
+                        <span
+                            class="absolute -bottom-1 left-0 w-0 h-0.5 bg-secondary transition-all duration-300 group-hover:w-full"></span>
                     </a>
-                    <a href="contact.html" class="bg-secondary hover:bg-secondary/90 text-secondary-foreground rounded-full px-6 py-2 font-medium transition-colors duration-300 text-sm">
+                    <a href="contact.html"
+                        class="bg-secondary hover:bg-secondary/90 text-secondary-foreground rounded-full px-6 py-2 font-medium transition-colors duration-300 text-sm">
                         Contact
                     </a>
                 </div>
@@ -156,15 +126,23 @@
         </div>
 
         <!-- Mobile Menu -->
-        <div class="lg:hidden fixed top-24 left-1/2 -translate-x-1/2 z-40 bg-white/95 backdrop-blur-xl rounded-2xl p-4 shadow-xl border border-white/20 hidden transition-all duration-300 transform max-w-xs w-80 glass" id="mobile-menu">
+        <div class="lg:hidden fixed top-24 left-1/2 -translate-x-1/2 z-40 bg-white/95 backdrop-blur-xl rounded-2xl p-4 shadow-xl border border-white/20 hidden transition-all duration-300 transform max-w-xs w-80 glass"
+            id="mobile-menu">
             <div class="flex flex-col gap-3">
-                <a href="index.html" class="text-foreground hover:text-secondary transition-colors duration-300 font-medium py-2 px-2 rounded-lg hover:bg-secondary/10">Accueil</a>
-                <a href="about.html" class="text-secondary transition-colors duration-300 font-medium py-2 px-2 rounded-lg bg-secondary/10">À propos</a>
-                <a href="products.html" class="text-foreground hover:text-secondary transition-colors duration-300 font-medium py-2 px-2 rounded-lg hover:bg-secondary/10">Produits</a>
-                <a href="services.html" class="text-foreground hover:text-secondary transition-colors duration-300 font-medium py-2 px-2 rounded-lg hover:bg-secondary/10">Services</a>
-                <a href="contact.html" class="text-foreground hover:text-secondary transition-colors duration-300 font-medium py-2 px-2 rounded-lg hover:bg-secondary/10">Contact</a>
+                <a href="index.html"
+                    class="text-foreground hover:text-secondary transition-colors duration-300 font-medium py-2 px-2 rounded-lg hover:bg-secondary/10">Accueil</a>
+                <a href="about.html"
+                    class="text-secondary transition-colors duration-300 font-medium py-2 px-2 rounded-lg bg-secondary/10">À
+                    propos</a>
+                <a href="products.html"
+                    class="text-foreground hover:text-secondary transition-colors duration-300 font-medium py-2 px-2 rounded-lg hover:bg-secondary/10">Produits</a>
+                <a href="services.html"
+                    class="text-foreground hover:text-secondary transition-colors duration-300 font-medium py-2 px-2 rounded-lg hover:bg-secondary/10">Services</a>
+                <a href="contact.html"
+                    class="text-foreground hover:text-secondary transition-colors duration-300 font-medium py-2 px-2 rounded-lg hover:bg-secondary/10">Contact</a>
                 <div class="border-t border-gray-200 pt-3 mt-2">
-                    <a href="contact.html" class="bg-secondary hover:bg-secondary/90 text-secondary-foreground w-full rounded-full py-2.5 px-4 text-center font-medium transition-colors duration-300 block">
+                    <a href="contact.html"
+                        class="bg-secondary hover:bg-secondary/90 text-secondary-foreground w-full rounded-full py-2.5 px-4 text-center font-medium transition-colors duration-300 block">
                         Nous contacter
                     </a>
                 </div>
@@ -175,28 +153,31 @@
     <!-- MAIN CONTENT -->
     <main>
         <!-- HERO SECTION -->
-        <section class="relative pt-32 pb-0 overflow-hidden bg-gradient-to-br from-background via-muted/5 to-background">
+        <section
+            class="relative pt-32 pb-0 overflow-hidden bg-gradient-to-br from-background via-muted/5 to-background">
             <!-- Connecting geometric elements -->
             <div class="absolute inset-0">
-                <div class="absolute top-20 right-20 w-32 h-32 border-2 border-secondary/10 rounded-full animate-spin" style="animation-duration: 25s;"></div>
+                <div class="absolute top-20 right-20 w-32 h-32 border-2 border-secondary/10 rounded-full animate-spin"
+                    style="animation-duration: 25s;"></div>
                 <div class="absolute bottom-40 left-20 w-24 h-24 bg-accent/5 rotate-45 animate-pulse"></div>
                 <div class="absolute top-1/2 right-10 w-4 h-4 bg-primary/20 rounded-full animate-ping"></div>
             </div>
 
             <div class="container mx-auto px-4 lg:px-8">
-                <div class="grid grid-cols-1 lg:grid-cols-2 gap-0 min-h-[70vh]">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-0 min-h-[90vh]">
                     <!-- Left side - Text content -->
                     <div class="flex flex-col justify-center py-20 lg:pr-16 relative z-10">
-                        <div class="inline-block px-6 py-2 rounded-full bg-secondary/10 mb-6 text-sm font-medium text-secondary border border-secondary/20 w-fit">
+                        <div
+                            class="inline-block px-6 py-2 rounded-full bg-secondary/10 mb-6 text-sm font-medium text-secondary border border-secondary/20 w-fit">
                             Notre histoire
                         </div>
-                        <h1 class="text-6xl md:text-7xl font-bold mb-8 text-primary animate-fade-in leading-tight">
+                        <h1 class="text-5xl md:text-5xl font-bold mb-8 text-primary animate-fade-in leading-tight">
                             Ancrés en Afrique,
                             <br />
                             <span class="text-secondary">Connectés au monde</span>
                         </h1>
                         <p class="text-xl text-muted-foreground leading-relaxed mb-8">
-                            Une entreprise burkinabè dédiée à l'excellence dans l'export de produits agricoles 
+                            Une entreprise burkinabè dédiée à l'excellence dans l'export de produits agricoles
                             vers les marchés mondiaux.
                         </p>
                         <div class="flex gap-12">
@@ -218,20 +199,18 @@
                     <!-- Right side - Image with diagonal overlay -->
                     <div class="relative lg:absolute lg:right-0 lg:top-0 lg:w-1/2 lg:h-full">
                         <div class="absolute inset-0 bg-primary/5 lg:clip-diagonal-left"></div>
-                        <img
-                            src="assets/images/african-team-working-in-agricultural-warehouse.jpg"
-                            alt="Notre équipe"
-                            class="w-full h-full object-cover lg:clip-diagonal-left"
-                        />
+                        <img src="assets/images/african-team-working-in-agricultural-warehouse.jpg" alt="Notre équipe"
+                            class="w-full h-full object-cover lg:clip-diagonal-left" />
                         <div class="absolute inset-0 bg-primary/20 lg:clip-diagonal-left"></div>
                     </div>
-                    
+
                 </div>
             </div>
 
             <!-- Transition element to next section -->
             <div class="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-b from-transparent to-background/50"></div>
-            <div class="absolute -bottom-8 left-1/2 -translate-x-1/2 w-16 h-16 bg-secondary/20 rounded-full border-4 border-white shadow-lg flex items-center justify-center">
+            <div
+                class="absolute -bottom-8 left-1/2 -translate-x-1/2 w-16 h-16 bg-secondary/20 rounded-full border-4 border-white shadow-lg flex items-center justify-center">
                 <div class="w-6 h-6 bg-secondary rounded-full animate-pulse"></div>
             </div>
         </section>
@@ -241,13 +220,15 @@
             <!-- Continuing geometric elements from previous section -->
             <div class="absolute top-20 right-0 w-96 h-96 bg-secondary/5 rounded-full blur-3xl"></div>
             <div class="absolute top-10 left-10 w-24 h-24 border-2 border-accent/10 rotate-45 animate-pulse"></div>
-            <div class="absolute bottom-20 right-20 w-16 h-16 bg-primary/5 rounded-full animate-bounce" style="animation-delay: 1s; animation-duration: 4s;"></div>
+            <div class="absolute bottom-20 right-20 w-16 h-16 bg-primary/5 rounded-full animate-bounce"
+                style="animation-delay: 1s; animation-duration: 4s;"></div>
 
             <div class="container mx-auto px-4 lg:px-8">
                 <div class="max-w-5xl mx-auto">
                     <!-- Section header -->
                     <div class="text-center mb-16">
-                        <div class="inline-block px-4 py-2 bg-secondary/10 rounded-full mb-6 text-sm font-semibold text-secondary border border-secondary/20">
+                        <div
+                            class="inline-block px-4 py-2 bg-secondary/10 rounded-full mb-6 text-sm font-semibold text-secondary border border-secondary/20">
                             Notre parcours
                         </div>
                         <h2 class="text-4xl lg:text-5xl font-bold text-primary mb-4">
@@ -261,38 +242,44 @@
                     <!-- Timeline -->
                     <div class="relative">
                         <!-- Timeline line -->
-                        <div class="absolute left-8 lg:left-1/2 top-0 bottom-0 w-0.5 bg-gradient-to-b from-secondary via-primary to-accent lg:-translate-x-1/2"></div>
+                        <div
+                            class="absolute left-8 lg:left-1/2 top-0 bottom-0 w-0.5 bg-gradient-to-b from-secondary via-primary to-accent lg:-translate-x-1/2">
+                        </div>
 
                         <!-- Timeline items -->
                         <div class="space-y-12">
-                            
+
                             <!-- Item 1: Foundation -->
                             <div class="relative flex items-center">
                                 <!-- Timeline dot -->
-                                <div class="absolute left-6 lg:left-1/2 w-4 h-4 bg-secondary rounded-full border-4 border-white shadow-lg lg:-translate-x-1/2 z-10"></div>
-                                
+                                <div
+                                    class="absolute left-6 lg:left-1/2 w-4 h-4 bg-secondary rounded-full border-4 border-white shadow-lg lg:-translate-x-1/2 z-10">
+                                </div>
+
                                 <!-- Content -->
                                 <div class="ml-16 lg:ml-0 lg:grid lg:grid-cols-2 lg:gap-12 lg:items-center">
                                     <div class="lg:text-right lg:pr-8">
-                                        <div class="inline-block px-3 py-1 bg-secondary/10 rounded-full text-sm font-medium text-secondary mb-3">
+                                        <div
+                                            class="inline-block px-3 py-1 bg-secondary/10 rounded-full text-sm font-medium text-secondary mb-3">
                                             2024
                                         </div>
                                         <h3 class="text-2xl font-bold text-primary mb-3">Fondation</h3>
                                         <p class="text-muted-foreground leading-relaxed">
-                                            Naissance d'une <span class="text-secondary font-semibold">vision entrepreneuriale</span> 
+                                            Naissance d'une <span class="text-secondary font-semibold">vision
+                                                entrepreneuriale</span>
                                             au cœur du Burkina Faso pour connecter l'Afrique aux marchés globaux.
                                         </p>
                                     </div>
-                                    
+
                                     <!-- Simple image -->
                                     <div class="mt-6 lg:mt-0 lg:pl-8">
                                         <div class="relative group">
-                                            <div class="absolute -inset-2 bg-secondary/10 rounded-2xl rotate-2 group-hover:rotate-3 transition-transform duration-300"></div>
-                                            <img 
-                                                src="assets/images/african-agricultural-production-facility.jpg" 
-                                                alt="Fondation D&S TRADING" 
-                                                class="relative w-full h-48 object-cover rounded-2xl shadow-lg"
-                                            />
+                                            <div
+                                                class="absolute -inset-2 bg-secondary/10 rounded-2xl rotate-2 group-hover:rotate-3 transition-transform duration-300">
+                                            </div>
+                                            <img src="assets/images/african-agricultural-production-facility.jpg"
+                                                alt="Fondation D&S TRADING"
+                                                class="relative w-full h-48 object-cover rounded-2xl shadow-lg" />
                                         </div>
                                     </div>
                                 </div>
@@ -301,36 +288,44 @@
                             <!-- Item 2: Vision -->
                             <div class="relative flex items-center">
                                 <!-- Timeline dot -->
-                                <div class="absolute left-6 lg:left-1/2 w-4 h-4 bg-primary rounded-full border-4 border-white shadow-lg lg:-translate-x-1/2 z-10"></div>
-                                
+                                <div
+                                    class="absolute left-6 lg:left-1/2 w-4 h-4 bg-primary rounded-full border-4 border-white shadow-lg lg:-translate-x-1/2 z-10">
+                                </div>
+
                                 <!-- Content -->
                                 <div class="ml-16 lg:ml-0 lg:grid lg:grid-cols-2 lg:gap-12 lg:items-center">
                                     <div class="lg:order-2 lg:pl-8">
-                                        <div class="inline-block px-3 py-1 bg-primary/10 rounded-full text-sm font-medium text-primary mb-3">
+                                        <div
+                                            class="inline-block px-3 py-1 bg-primary/10 rounded-full text-sm font-medium text-primary mb-3">
                                             Vision
                                         </div>
                                         <h3 class="text-2xl font-bold text-primary mb-3">Excellence & Qualité</h3>
                                         <p class="text-muted-foreground leading-relaxed">
-                                            Mise en place de <span class="text-primary font-semibold">standards rigoureux</span> 
+                                            Mise en place de <span class="text-primary font-semibold">standards
+                                                rigoureux</span>
                                             et développement d'un réseau de partenaires de confiance.
                                         </p>
                                     </div>
-                                    
+
                                     <!-- Stats cards -->
                                     <div class="mt-6 lg:mt-0 lg:order-1 lg:pr-8 grid grid-cols-2 gap-3">
-                                        <div class="bg-white/80 backdrop-blur-sm rounded-xl p-4 border border-white/30 text-center">
+                                        <div
+                                            class="bg-white/80 backdrop-blur-sm rounded-xl p-4 border border-white/30 text-center">
                                             <div class="text-2xl font-bold text-primary mb-1">100%</div>
                                             <div class="text-xs text-muted-foreground">Traçabilité</div>
                                         </div>
-                                        <div class="bg-white/80 backdrop-blur-sm rounded-xl p-4 border border-white/30 text-center">
+                                        <div
+                                            class="bg-white/80 backdrop-blur-sm rounded-xl p-4 border border-white/30 text-center">
                                             <div class="text-2xl font-bold text-secondary mb-1">ISO</div>
                                             <div class="text-xs text-muted-foreground">Certifications</div>
                                         </div>
-                                        <div class="bg-white/80 backdrop-blur-sm rounded-xl p-4 border border-white/30 text-center">
+                                        <div
+                                            class="bg-white/80 backdrop-blur-sm rounded-xl p-4 border border-white/30 text-center">
                                             <div class="text-2xl font-bold text-accent mb-1">24h</div>
                                             <div class="text-xs text-muted-foreground">Réactivité</div>
                                         </div>
-                                        <div class="bg-white/80 backdrop-blur-sm rounded-xl p-4 border border-white/30 text-center">
+                                        <div
+                                            class="bg-white/80 backdrop-blur-sm rounded-xl p-4 border border-white/30 text-center">
                                             <div class="text-2xl font-bold text-primary mb-1">+5</div>
                                             <div class="text-xs text-muted-foreground">Pays</div>
                                         </div>
@@ -341,38 +336,51 @@
                             <!-- Item 3: Impact -->
                             <div class="relative flex items-center">
                                 <!-- Timeline dot -->
-                                <div class="absolute left-6 lg:left-1/2 w-4 h-4 bg-accent rounded-full border-4 border-white shadow-lg lg:-translate-x-1/2 z-10"></div>
-                                
+                                <div
+                                    class="absolute left-6 lg:left-1/2 w-4 h-4 bg-accent rounded-full border-4 border-white shadow-lg lg:-translate-x-1/2 z-10">
+                                </div>
+
                                 <!-- Content -->
                                 <div class="ml-16 lg:ml-0 lg:grid lg:grid-cols-2 lg:gap-12 lg:items-center">
                                     <div class="lg:text-right lg:pr-8">
-                                        <div class="inline-block px-3 py-1 bg-accent/10 rounded-full text-sm font-medium text-accent mb-3">
+                                        <div
+                                            class="inline-block px-3 py-1 bg-accent/10 rounded-full text-sm font-medium text-accent mb-3">
                                             Impact
                                         </div>
                                         <h3 class="text-2xl font-bold text-primary mb-3">Expertise & Partenariat</h3>
                                         <p class="text-muted-foreground leading-relaxed">
-                                            Développement d'une <span class="text-accent font-semibold">chaîne logistique</span> 
+                                            Développement d'une <span class="text-accent font-semibold">chaîne
+                                                logistique</span>
                                             optimisée et création d'un écosystème durable.
                                         </p>
                                     </div>
-                                    
+
                                     <!-- Key points -->
                                     <div class="mt-6 lg:mt-0 lg:pl-8 space-y-3">
-                                        <div class="flex items-center gap-3 p-3 bg-white/60 backdrop-blur-sm rounded-xl border border-white/20">
-                                            <div class="w-8 h-8 bg-accent/10 rounded-lg flex items-center justify-center">
-                                                <i data-lucide="users" class="text-accent" style="width: 16px; height: 16px;"></i>
+                                        <div
+                                            class="flex items-center gap-3 p-3 bg-white/60 backdrop-blur-sm rounded-xl border border-white/20">
+                                            <div
+                                                class="w-8 h-8 bg-accent/10 rounded-lg flex items-center justify-center">
+                                                <i data-lucide="users" class="text-accent"
+                                                    style="width: 16px; height: 16px;"></i>
                                             </div>
                                             <span class="text-sm font-medium text-primary">Réseau de producteurs</span>
                                         </div>
-                                        <div class="flex items-center gap-3 p-3 bg-white/60 backdrop-blur-sm rounded-xl border border-white/20">
-                                            <div class="w-8 h-8 bg-secondary/10 rounded-lg flex items-center justify-center">
-                                                <i data-lucide="truck" class="text-secondary" style="width: 16px; height: 16px;"></i>
+                                        <div
+                                            class="flex items-center gap-3 p-3 bg-white/60 backdrop-blur-sm rounded-xl border border-white/20">
+                                            <div
+                                                class="w-8 h-8 bg-secondary/10 rounded-lg flex items-center justify-center">
+                                                <i data-lucide="truck" class="text-secondary"
+                                                    style="width: 16px; height: 16px;"></i>
                                             </div>
                                             <span class="text-sm font-medium text-primary">Logistique optimisée</span>
                                         </div>
-                                        <div class="flex items-center gap-3 p-3 bg-white/60 backdrop-blur-sm rounded-xl border border-white/20">
-                                            <div class="w-8 h-8 bg-primary/10 rounded-lg flex items-center justify-center">
-                                                <i data-lucide="leaf" class="text-primary" style="width: 16px; height: 16px;"></i>
+                                        <div
+                                            class="flex items-center gap-3 p-3 bg-white/60 backdrop-blur-sm rounded-xl border border-white/20">
+                                            <div
+                                                class="w-8 h-8 bg-primary/10 rounded-lg flex items-center justify-center">
+                                                <i data-lucide="leaf" class="text-primary"
+                                                    style="width: 16px; height: 16px;"></i>
                                             </div>
                                             <span class="text-sm font-medium text-primary">Impact durable</span>
                                         </div>
@@ -386,17 +394,20 @@
 
             <!-- Transition element to next section -->
             <div class="absolute bottom-0 left-0 right-0 h-24 bg-gradient-to-b from-transparent to-muted/10"></div>
-            <div class="absolute -bottom-6 right-1/4 w-12 h-12 bg-accent/20 rounded-full border-2 border-white shadow-lg flex items-center justify-center">
+            <div
+                class="absolute -bottom-6 right-1/4 w-12 h-12 bg-accent/20 rounded-full border-2 border-white shadow-lg flex items-center justify-center">
                 <div class="w-4 h-4 bg-accent rounded-full animate-pulse"></div>
             </div>
         </section>
 
         <!-- MISSION & VISION SECTION -->
-        <section class="py-24 lg:py-32 relative overflow-hidden bg-gradient-to-br from-background via-muted/10 to-background">
+        <section
+            class="py-24 lg:py-32 relative overflow-hidden bg-gradient-to-br from-background via-muted/10 to-background">
             <!-- Geometric Background Elements -->
             <div class="absolute inset-0">
                 <!-- Large animated shapes -->
-                <div class="absolute top-20 left-10 w-48 h-48 border-2 border-secondary/10 rounded-full animate-spin" style="animation-duration: 30s;"></div>
+                <div class="absolute top-20 left-10 w-48 h-48 border-2 border-secondary/10 rounded-full animate-spin"
+                    style="animation-duration: 30s;"></div>
                 <div class="absolute bottom-20 right-10 w-32 h-32 bg-accent/5 rotate-45 animate-pulse"></div>
             </div>
 
@@ -404,146 +415,183 @@
                 <div class="max-w-6xl mx-auto">
                     <!-- Mission & Vision Cards -->
                     <div class="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
-                            
-                            <!-- MISSION CARD -->
-                            <div class="relative group">
-                                <!-- Geometric background layers -->
-                                <div class="absolute -inset-4 bg-primary/10 rounded-[3rem] rotate-2 group-hover:rotate-4 transition-transform duration-500"></div>
-                                <div class="absolute -inset-2 bg-secondary/5 rounded-[3rem] -rotate-1 group-hover:-rotate-2 transition-transform duration-500"></div>
-                                
-                                <!-- Main card -->
-                                <div class="relative bg-white/95 backdrop-blur-xl rounded-[3rem] p-8 lg:p-12 shadow-2xl border border-white/50 min-h-[400px] flex flex-col justify-center">
-                                    <!-- Floating icon with geometric frame -->
-                                    <div class="absolute -top-8 left-8">
-                                        <div class="relative">
-                                            <div class="absolute inset-0 bg-primary/20 rounded-2xl rotate-45"></div>
-                                            <div class="relative w-16 h-16 bg-primary rounded-2xl flex items-center justify-center shadow-lg">
-                                                <i data-lucide="target" class="text-white" style="width: 32px; height: 32px;"></i>
-                                            </div>
-                                        </div>
-                                    </div>
 
-                                    <!-- Content -->
-                                    <div class="pt-8">
-                                        <div class="mb-6">
-                                            <span class="inline-block px-4 py-2 bg-primary/10 text-primary text-sm font-semibold rounded-full mb-4">
-                                                Mission
-                                            </span>
-                                            <h3 class="text-3xl lg:text-4xl font-bold text-primary mb-4">
-                                                Connecter & 
-                                                <span class="text-secondary">Valoriser</span>
-                                            </h3>
-                                        </div>
-                                        
-                                        <p class="text-lg text-muted-foreground leading-relaxed mb-8">
-                                            Connecter les <span class="text-primary font-semibold">producteurs africains</span> aux 
-                                            <span class="text-secondary font-semibold">marchés internationaux</span> en garantissant 
-                                            qualité, traçabilité et transparence à chaque étape.
-                                        </p>
-
-                                        <!-- Key points with icons -->
-                                        <div class="space-y-3">
-                                            <div class="flex items-center gap-3">
-                                                <div class="w-8 h-8 bg-primary/10 rounded-lg flex items-center justify-center">
-                                                    <i data-lucide="shield-check" class="text-primary" style="width: 16px; height: 16px;"></i>
-                                                </div>
-                                                <span class="text-sm font-medium text-muted-foreground">Qualité garantie</span>
-                                            </div>
-                                            <div class="flex items-center gap-3">
-                                                <div class="w-8 h-8 bg-secondary/10 rounded-lg flex items-center justify-center">
-                                                    <i data-lucide="map-pin" class="text-secondary" style="width: 16px; height: 16px;"></i>
-                                                </div>
-                                                <span class="text-sm font-medium text-muted-foreground">Traçabilité complète</span>
-                                            </div>
-                                            <div class="flex items-center gap-3">
-                                                <div class="w-8 h-8 bg-accent/10 rounded-lg flex items-center justify-center">
-                                                    <i data-lucide="eye" class="text-accent" style="width: 16px; height: 16px;"></i>
-                                                </div>
-                                                <span class="text-sm font-medium text-muted-foreground">Transparence totale</span>
-                                            </div>
-                                        </div>
-                                    </div>
-
-                                    <!-- Decorative elements -->
-                                    <div class="absolute bottom-8 right-8 flex gap-2">
-                                        <div class="w-3 h-3 bg-primary rounded-full animate-pulse"></div>
-                                        <div class="w-3 h-3 bg-secondary rounded-full animate-pulse" style="animation-delay: 0.5s;"></div>
-                                        <div class="w-3 h-3 bg-accent rounded-full animate-pulse" style="animation-delay: 1s;"></div>
-                                    </div>
-                                </div>
-
-                                <!-- Floating accent shapes -->
-                                <div class="absolute -bottom-4 -right-4 w-8 h-8 bg-primary/20 backdrop-blur-sm rounded-xl rotate-45 group-hover:rotate-90 transition-transform duration-500"></div>
+                        <!-- MISSION CARD -->
+                        <div class="relative group">
+                            <!-- Geometric background layers -->
+                            <div
+                                class="absolute -inset-4 bg-primary/10 rounded-[3rem] rotate-2 group-hover:rotate-4 transition-transform duration-500">
+                            </div>
+                            <div
+                                class="absolute -inset-2 bg-secondary/5 rounded-[3rem] -rotate-1 group-hover:-rotate-2 transition-transform duration-500">
                             </div>
 
-                            <!-- VISION CARD -->
-                            <div class="relative group lg:mt-16">
-                                <!-- Geometric background layers -->
-                                <div class="absolute -inset-4 bg-secondary/10 rounded-[3rem] -rotate-2 group-hover:-rotate-4 transition-transform duration-500"></div>
-                                <div class="absolute -inset-2 bg-accent/5 rounded-[3rem] rotate-1 group-hover:rotate-2 transition-transform duration-500"></div>
-                                
-                                <!-- Main card -->
-                                <div class="relative bg-white/95 backdrop-blur-xl rounded-[3rem] p-8 lg:p-12 shadow-2xl border border-white/50 min-h-[400px] flex flex-col justify-center">
-                                    <!-- Floating icon with geometric frame -->
-                                    <div class="absolute -top-8 left-8">
-                                        <div class="relative">
-                                            <div class="absolute inset-0 bg-secondary/20 rounded-2xl rotate-45"></div>
-                                            <div class="relative w-16 h-16 bg-secondary rounded-2xl flex items-center justify-center shadow-lg">
-                                                <i data-lucide="telescope" class="text-white" style="width: 32px; height: 32px;"></i>
-                                            </div>
+                            <!-- Main card -->
+                            <div
+                                class="relative bg-white/95 backdrop-blur-xl rounded-[3rem] p-8 lg:p-12 shadow-2xl border border-white/50 min-h-[400px] flex flex-col justify-center">
+                                <!-- Floating icon with geometric frame -->
+                                <div class="absolute -top-8 left-8">
+                                    <div class="relative">
+                                        <div class="absolute inset-0 bg-primary/20 rounded-2xl rotate-45"></div>
+                                        <div
+                                            class="relative w-16 h-16 bg-primary rounded-2xl flex items-center justify-center shadow-lg">
+                                            <i data-lucide="target" class="text-white"
+                                                style="width: 32px; height: 32px;"></i>
                                         </div>
-                                    </div>
-
-                                    <!-- Content -->
-                                    <div class="pt-8">
-                                        <div class="mb-6">
-                                            <span class="inline-block px-4 py-2 bg-secondary/10 text-secondary text-sm font-semibold rounded-full mb-4">
-                                                Vision
-                                            </span>
-                                            <h3 class="text-3xl lg:text-4xl font-bold text-primary mb-4">
-                                                Leader & 
-                                                <span class="text-accent">Durable</span>
-                                            </h3>
-                                        </div>
-                                        
-                                        <p class="text-lg text-muted-foreground leading-relaxed mb-8">
-                                            Devenir le <span class="text-secondary font-semibold">leader régional</span> de l'export 
-                                            agricole en Afrique de l'Ouest, reconnu pour notre 
-                                            <span class="text-accent font-semibold">engagement durable</span>.
-                                        </p>
-
-                                        <!-- Vision metrics -->
-                                        <div class="grid grid-cols-2 gap-4">
-                                            <div class="text-center p-4 bg-secondary/5 rounded-2xl">
-                                                <div class="text-2xl font-bold text-secondary mb-1">2030</div>
-                                                <div class="text-xs text-muted-foreground">Objectif leadership</div>
-                                            </div>
-                                            <div class="text-center p-4 bg-accent/5 rounded-2xl">
-                                                <div class="text-2xl font-bold text-accent mb-1">100%</div>
-                                                <div class="text-xs text-muted-foreground">Développement durable</div>
-                                            </div>
-                                        </div>
-                                    </div>
-
-                                    <!-- Decorative elements -->
-                                    <div class="absolute bottom-8 right-8 flex gap-2">
-                                        <div class="w-3 h-3 bg-secondary rounded-full animate-pulse"></div>
-                                        <div class="w-3 h-3 bg-accent rounded-full animate-pulse" style="animation-delay: 0.5s;"></div>
-                                        <div class="w-3 h-3 bg-primary rounded-full animate-pulse" style="animation-delay: 1s;"></div>
                                     </div>
                                 </div>
 
-                                <!-- Floating accent shapes -->
-                                <div class="absolute -bottom-4 -left-4 w-8 h-8 bg-secondary/20 backdrop-blur-sm rounded-xl -rotate-45 group-hover:-rotate-90 transition-transform duration-500"></div>
+                                <!-- Content -->
+                                <div class="pt-8">
+                                    <div class="mb-6">
+                                        <span
+                                            class="inline-block px-4 py-2 bg-primary/10 text-primary text-sm font-semibold rounded-full mb-4">
+                                            Mission
+                                        </span>
+                                        <h3 class="text-3xl lg:text-4xl font-bold text-primary mb-4">
+                                            Connecter &
+                                            <span class="text-secondary">Valoriser</span>
+                                        </h3>
+                                    </div>
+
+                                    <p class="text-lg text-muted-foreground leading-relaxed mb-8">
+                                        Connecter les <span class="text-primary font-semibold">producteurs
+                                            africains</span> aux
+                                        <span class="text-secondary font-semibold">marchés internationaux</span> en
+                                        garantissant
+                                        qualité, traçabilité et transparence à chaque étape.
+                                    </p>
+
+                                    <!-- Key points with icons -->
+                                    <div class="space-y-3">
+                                        <div class="flex items-center gap-3">
+                                            <div
+                                                class="w-8 h-8 bg-primary/10 rounded-lg flex items-center justify-center">
+                                                <i data-lucide="shield-check" class="text-primary"
+                                                    style="width: 16px; height: 16px;"></i>
+                                            </div>
+                                            <span class="text-sm font-medium text-muted-foreground">Qualité
+                                                garantie</span>
+                                        </div>
+                                        <div class="flex items-center gap-3">
+                                            <div
+                                                class="w-8 h-8 bg-secondary/10 rounded-lg flex items-center justify-center">
+                                                <i data-lucide="map-pin" class="text-secondary"
+                                                    style="width: 16px; height: 16px;"></i>
+                                            </div>
+                                            <span class="text-sm font-medium text-muted-foreground">Traçabilité
+                                                complète</span>
+                                        </div>
+                                        <div class="flex items-center gap-3">
+                                            <div
+                                                class="w-8 h-8 bg-accent/10 rounded-lg flex items-center justify-center">
+                                                <i data-lucide="eye" class="text-accent"
+                                                    style="width: 16px; height: 16px;"></i>
+                                            </div>
+                                            <span class="text-sm font-medium text-muted-foreground">Transparence
+                                                totale</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Decorative elements -->
+                                <div class="absolute bottom-8 right-8 flex gap-2">
+                                    <div class="w-3 h-3 bg-primary rounded-full animate-pulse"></div>
+                                    <div class="w-3 h-3 bg-secondary rounded-full animate-pulse"
+                                        style="animation-delay: 0.5s;"></div>
+                                    <div class="w-3 h-3 bg-accent rounded-full animate-pulse"
+                                        style="animation-delay: 1s;"></div>
+                                </div>
+                            </div>
+
+                            <!-- Floating accent shapes -->
+                            <div
+                                class="absolute -bottom-4 -right-4 w-8 h-8 bg-primary/20 backdrop-blur-sm rounded-xl rotate-45 group-hover:rotate-90 transition-transform duration-500">
+                            </div>
+                        </div>
+
+                        <!-- VISION CARD -->
+                        <div class="relative group lg:mt-16">
+                            <!-- Geometric background layers -->
+                            <div
+                                class="absolute -inset-4 bg-secondary/10 rounded-[3rem] -rotate-2 group-hover:-rotate-4 transition-transform duration-500">
+                            </div>
+                            <div
+                                class="absolute -inset-2 bg-accent/5 rounded-[3rem] rotate-1 group-hover:rotate-2 transition-transform duration-500">
+                            </div>
+
+                            <!-- Main card -->
+                            <div
+                                class="relative bg-white/95 backdrop-blur-xl rounded-[3rem] p-8 lg:p-12 shadow-2xl border border-white/50 min-h-[400px] flex flex-col justify-center">
+                                <!-- Floating icon with geometric frame -->
+                                <div class="absolute -top-8 left-8">
+                                    <div class="relative">
+                                        <div class="absolute inset-0 bg-secondary/20 rounded-2xl rotate-45"></div>
+                                        <div
+                                            class="relative w-16 h-16 bg-secondary rounded-2xl flex items-center justify-center shadow-lg">
+                                            <i data-lucide="telescope" class="text-white"
+                                                style="width: 32px; height: 32px;"></i>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Content -->
+                                <div class="pt-8">
+                                    <div class="mb-6">
+                                        <span
+                                            class="inline-block px-4 py-2 bg-secondary/10 text-secondary text-sm font-semibold rounded-full mb-4">
+                                            Vision
+                                        </span>
+                                        <h3 class="text-3xl lg:text-4xl font-bold text-primary mb-4">
+                                            Leader &
+                                            <span class="text-accent">Durable</span>
+                                        </h3>
+                                    </div>
+
+                                    <p class="text-lg text-muted-foreground leading-relaxed mb-8">
+                                        Devenir le <span class="text-secondary font-semibold">leader régional</span> de
+                                        l'export
+                                        agricole en Afrique de l'Ouest, reconnu pour notre
+                                        <span class="text-accent font-semibold">engagement durable</span>.
+                                    </p>
+
+                                    <!-- Vision metrics -->
+                                    <div class="grid grid-cols-2 gap-4">
+                                        <div class="text-center p-4 bg-secondary/5 rounded-2xl">
+                                            <div class="text-2xl font-bold text-secondary mb-1">2030</div>
+                                            <div class="text-xs text-muted-foreground">Objectif leadership</div>
+                                        </div>
+                                        <div class="text-center p-4 bg-accent/5 rounded-2xl">
+                                            <div class="text-2xl font-bold text-accent mb-1">100%</div>
+                                            <div class="text-xs text-muted-foreground">Développement durable</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Decorative elements -->
+                                <div class="absolute bottom-8 right-8 flex gap-2">
+                                    <div class="w-3 h-3 bg-secondary rounded-full animate-pulse"></div>
+                                    <div class="w-3 h-3 bg-accent rounded-full animate-pulse"
+                                        style="animation-delay: 0.5s;"></div>
+                                    <div class="w-3 h-3 bg-primary rounded-full animate-pulse"
+                                        style="animation-delay: 1s;"></div>
+                                </div>
+                            </div>
+
+                            <!-- Floating accent shapes -->
+                            <div
+                                class="absolute -bottom-4 -left-4 w-8 h-8 bg-secondary/20 backdrop-blur-sm rounded-xl -rotate-45 group-hover:-rotate-90 transition-transform duration-500">
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
+            </div>
 
             <!-- Transition element to next section -->
             <div class="absolute bottom-0 left-0 right-0 h-20 bg-gradient-to-b from-transparent to-background/30"></div>
-            <div class="absolute -bottom-4 left-1/3 w-8 h-8 bg-primary/20 rounded-full border border-white shadow-md flex items-center justify-center">
+            <div
+                class="absolute -bottom-4 left-1/3 w-8 h-8 bg-primary/20 rounded-full border border-white shadow-md flex items-center justify-center">
                 <div class="w-3 h-3 bg-primary rounded-full animate-pulse"></div>
             </div>
         </section>
@@ -552,13 +600,15 @@
         <section class="py-32 bg-gradient-to-br from-background via-muted/5 to-background relative overflow-hidden">
             <!-- Continuing geometric flow -->
             <div class="absolute bottom-0 left-0 w-96 h-96 bg-accent/5 rounded-full blur-3xl"></div>
-            <div class="absolute top-10 right-10 w-20 h-20 border border-primary/10 rounded-full animate-spin" style="animation-duration: 20s;"></div>
+            <div class="absolute top-10 right-10 w-20 h-20 border border-primary/10 rounded-full animate-spin"
+                style="animation-duration: 20s;"></div>
             <div class="absolute bottom-40 left-1/4 w-12 h-12 bg-secondary/5 rotate-45 animate-pulse"></div>
 
             <div class="container mx-auto px-4 lg:px-8">
                 <!-- Simple header -->
                 <div class="text-center mb-16">
-                    <div class="inline-block px-4 py-2 bg-secondary/10 rounded-full mb-6 text-sm font-semibold text-secondary border border-secondary/20">
+                    <div
+                        class="inline-block px-4 py-2 bg-secondary/10 rounded-full mb-6 text-sm font-semibold text-secondary border border-secondary/20">
                         Nos valeurs
                     </div>
                     <h2 class="text-4xl lg:text-5xl font-bold text-primary mb-4">
@@ -571,9 +621,10 @@
 
                 <!-- Simple grid layout -->
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
-                    
+
                     <!-- QUALITÉ -->
-                    <div class="bg-white/80 backdrop-blur-sm rounded-2xl p-8 border border-white/30 hover:shadow-lg transition-shadow duration-300">
+                    <div
+                        class="bg-white/80 backdrop-blur-sm rounded-2xl p-8 border border-white/30 hover:shadow-lg transition-shadow duration-300">
                         <div class="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center mb-6">
                             <i data-lucide="award" class="text-primary" style="width: 32px; height: 32px;"></i>
                         </div>
@@ -588,7 +639,8 @@
                     </div>
 
                     <!-- CONFIANCE -->
-                    <div class="bg-white/80 backdrop-blur-sm rounded-2xl p-8 border border-white/30 hover:shadow-lg transition-shadow duration-300">
+                    <div
+                        class="bg-white/80 backdrop-blur-sm rounded-2xl p-8 border border-white/30 hover:shadow-lg transition-shadow duration-300">
                         <div class="w-16 h-16 bg-secondary/10 rounded-2xl flex items-center justify-center mb-6">
                             <i data-lucide="handshake" class="text-secondary" style="width: 32px; height: 32px;"></i>
                         </div>
@@ -598,7 +650,8 @@
                         </p>
                         <div class="flex gap-4 pt-4 border-t border-secondary/10">
                             <div class="flex items-center gap-2">
-                                <i data-lucide="shield-check" class="text-secondary" style="width: 16px; height: 16px;"></i>
+                                <i data-lucide="shield-check" class="text-secondary"
+                                    style="width: 16px; height: 16px;"></i>
                                 <span class="text-sm text-muted-foreground">Fiabilité</span>
                             </div>
                             <div class="flex items-center gap-2">
@@ -609,7 +662,8 @@
                     </div>
 
                     <!-- DURABILITÉ -->
-                    <div class="bg-white/80 backdrop-blur-sm rounded-2xl p-8 border border-white/30 hover:shadow-lg transition-shadow duration-300">
+                    <div
+                        class="bg-white/80 backdrop-blur-sm rounded-2xl p-8 border border-white/30 hover:shadow-lg transition-shadow duration-300">
                         <div class="w-16 h-16 bg-accent/10 rounded-2xl flex items-center justify-center mb-6">
                             <i data-lucide="leaf" class="text-accent" style="width: 32px; height: 32px;"></i>
                         </div>
@@ -633,7 +687,8 @@
 
             <!-- Transition element to next section -->
             <div class="absolute bottom-0 left-0 right-0 h-16 bg-gradient-to-b from-transparent to-muted/20"></div>
-            <div class="absolute -bottom-3 right-2/3 w-6 h-6 bg-accent/30 rounded-full border border-white shadow-sm flex items-center justify-center">
+            <div
+                class="absolute -bottom-3 right-2/3 w-6 h-6 bg-accent/30 rounded-full border border-white shadow-sm flex items-center justify-center">
                 <div class="w-2 h-2 bg-accent rounded-full animate-pulse"></div>
             </div>
         </section>
@@ -643,16 +698,21 @@
             <!-- Flowing geometric elements from previous sections -->
             <div class="absolute inset-0">
                 <!-- Reduced geometric shapes for lighter feel -->
-                <div class="absolute top-20 right-10 w-64 h-64 bg-secondary/8 rounded-full blur-3xl animate-pulse"></div>
-                <div class="absolute bottom-20 left-10 w-48 h-48 bg-accent/8 rounded-full blur-3xl animate-pulse" style="animation-delay: 1s;"></div>
-                
+                <div class="absolute top-20 right-10 w-64 h-64 bg-secondary/8 rounded-full blur-3xl animate-pulse">
+                </div>
+                <div class="absolute bottom-20 left-10 w-48 h-48 bg-accent/8 rounded-full blur-3xl animate-pulse"
+                    style="animation-delay: 1s;"></div>
+
                 <!-- Subtle geometric patterns -->
-                <div class="absolute top-40 left-1/4 w-16 h-16 border border-secondary/15 rotate-45 animate-spin" style="animation-duration: 25s;"></div>
-                <div class="absolute bottom-40 right-1/4 w-12 h-12 bg-primary/8 rotate-12 animate-pulse" style="animation-delay: 2s;"></div>
-                
+                <div class="absolute top-40 left-1/4 w-16 h-16 border border-secondary/15 rotate-45 animate-spin"
+                    style="animation-duration: 25s;"></div>
+                <div class="absolute bottom-40 right-1/4 w-12 h-12 bg-primary/8 rotate-12 animate-pulse"
+                    style="animation-delay: 2s;"></div>
+
                 <!-- Minimal floating dots -->
                 <div class="absolute top-1/3 right-1/3 w-3 h-3 bg-secondary/30 rounded-full animate-ping"></div>
-                <div class="absolute bottom-1/3 left-1/3 w-2 h-2 bg-accent/40 rounded-full animate-ping" style="animation-delay: 1.5s;"></div>
+                <div class="absolute bottom-1/3 left-1/3 w-2 h-2 bg-accent/40 rounded-full animate-ping"
+                    style="animation-delay: 1.5s;"></div>
             </div>
 
             <div class="container mx-auto px-4 lg:px-8 relative z-10">
@@ -660,14 +720,17 @@
                     <!-- Header with innovative design -->
                     <div class="text-center mb-20">
                         <div class="relative inline-block">
-                            <div class="absolute -inset-4 bg-gradient-to-r from-secondary/20 via-primary/20 to-accent/20 rounded-full blur-xl"></div>
-                            <div class="relative px-8 py-3 rounded-full bg-white/80 backdrop-blur-sm border border-secondary/30 text-sm font-semibold text-primary">
+                            <div
+                                class="absolute -inset-4 bg-gradient-to-r from-secondary/20 via-primary/20 to-accent/20 rounded-full blur-xl">
+                            </div>
+                            <div
+                                class="relative px-8 py-3 rounded-full bg-white/80 backdrop-blur-sm border border-secondary/30 text-sm font-semibold text-primary">
                                 <i data-lucide="users" class="inline mr-2" style="width: 16px; height: 16px;"></i>
                                 Notre équipe
                             </div>
                         </div>
                         <h2 class="text-5xl md:text-7xl font-bold mt-8 mb-6 text-primary">
-                            Une équipe 
+                            Une équipe
                             <span class="text-secondary">
                                 passionnée
                             </span>
@@ -679,15 +742,21 @@
                         <!-- Mobile-first: Unified content -->
                         <div class="relative">
                             <!-- Background geometric shapes for mobile -->
-                            <div class="absolute -top-8 -left-4 w-24 h-24 border-2 border-secondary/20 rounded-full lg:hidden"></div>
-                            <div class="absolute -bottom-8 -right-4 w-16 h-16 bg-accent/10 rounded-full lg:hidden"></div>
-                            
+                            <div
+                                class="absolute -top-8 -left-4 w-24 h-24 border-2 border-secondary/20 rounded-full lg:hidden">
+                            </div>
+                            <div class="absolute -bottom-8 -right-4 w-16 h-16 bg-accent/10 rounded-full lg:hidden">
+                            </div>
+
                             <!-- Main quote card with integrated image on mobile -->
-                            <div class="relative bg-white/90 backdrop-blur-xl rounded-[2.5rem] p-6 md:p-8 lg:p-12 shadow-2xl border border-white/50">
+                            <div
+                                class="relative bg-white/90 backdrop-blur-xl rounded-[2.5rem] p-6 md:p-8 lg:p-12 shadow-2xl border border-white/50">
                                 <!-- Quote icon -->
                                 <div class="absolute -top-6 left-6 lg:left-8">
-                                    <div class="w-12 h-12 bg-secondary rounded-2xl flex items-center justify-center shadow-lg">
-                                        <i data-lucide="quote" class="text-white" style="width: 24px; height: 24px;"></i>
+                                    <div
+                                        class="w-12 h-12 bg-secondary rounded-2xl flex items-center justify-center shadow-lg">
+                                        <i data-lucide="quote" class="text-white"
+                                            style="width: 24px; height: 24px;"></i>
                                     </div>
                                 </div>
 
@@ -697,18 +766,22 @@
                                     <div class="lg:col-span-5 mb-8 lg:mb-0">
                                         <div class="relative group">
                                             <!-- Geometric frame -->
-                                            <div class="absolute -inset-2 bg-secondary/20 rounded-[2rem] rotate-2 group-hover:rotate-4 transition-transform duration-500"></div>
-                                            <div class="absolute -inset-1 bg-accent/20 rounded-[2rem] -rotate-1 group-hover:-rotate-2 transition-transform duration-500"></div>
-                                            
+                                            <div
+                                                class="absolute -inset-2 bg-secondary/20 rounded-[2rem] rotate-2 group-hover:rotate-4 transition-transform duration-500">
+                                            </div>
+                                            <div
+                                                class="absolute -inset-1 bg-accent/20 rounded-[2rem] -rotate-1 group-hover:-rotate-2 transition-transform duration-500">
+                                            </div>
+
                                             <!-- Image container -->
                                             <div class="relative rounded-[2rem] overflow-hidden shadow-xl">
-                                                <img 
-                                                    src="assets/images/african-team-working-in-agricultural-warehouse.jpg" 
-                                                    alt="Équipe D&S TRADING" 
-                                                    class="w-full h-[250px] lg:h-[300px] object-cover group-hover:scale-105 transition-transform duration-500"
-                                                />
+                                                <img src="assets/images/african-team-working-in-agricultural-warehouse.jpg"
+                                                    alt="Équipe D&S TRADING"
+                                                    class="w-full h-[250px] lg:h-[300px] object-cover group-hover:scale-105 transition-transform duration-500" />
                                                 <!-- Overlay with stats -->
-                                                <div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent"></div>
+                                                <div
+                                                    class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent">
+                                                </div>
                                                 <div class="absolute bottom-4 left-4 right-4">
                                                     <div class="flex justify-between items-end">
                                                         <div class="text-white">
@@ -735,26 +808,34 @@
 
                                     <!-- Quote content - Mobile: below image, Desktop: right side -->
                                     <div class="lg:col-span-7">
-                                        <blockquote class="text-xl md:text-2xl lg:text-3xl xl:text-4xl font-light leading-relaxed mb-6 lg:mb-8 text-primary">
-                                            <span class="text-secondary font-semibold">"Notre force</span> réside dans notre 
-                                            <span class="text-accent font-semibold">connaissance approfondie du terrain</span> 
-                                            et notre <span class="font-semibold">engagement indéfectible</span> 
+                                        <blockquote
+                                            class="text-xl md:text-2xl lg:text-3xl xl:text-4xl font-light leading-relaxed mb-6 lg:mb-8 text-primary">
+                                            <span class="text-secondary font-semibold">"Notre force</span> réside dans
+                                            notre
+                                            <span class="text-accent font-semibold">connaissance approfondie du
+                                                terrain</span>
+                                            et notre <span class="font-semibold">engagement indéfectible</span>
                                             envers l'excellence.
                                         </blockquote>
-                                        
+
                                         <div class="border-l-4 border-secondary/30 pl-4 lg:pl-6 mb-6 lg:mb-8">
-                                            <p class="text-base md:text-lg lg:text-xl text-muted-foreground leading-relaxed italic">
-                                                Chaque produit que nous exportons porte en lui 
-                                                <span class="text-secondary font-medium">l'histoire</span> et le 
-                                                <span class="text-accent font-medium">savoir-faire</span> des producteurs africains."
+                                            <p
+                                                class="text-base md:text-lg lg:text-xl text-muted-foreground leading-relaxed italic">
+                                                Chaque produit que nous exportons porte en lui
+                                                <span class="text-secondary font-medium">l'histoire</span> et le
+                                                <span class="text-accent font-medium">savoir-faire</span> des
+                                                producteurs africains."
                                             </p>
                                         </div>
 
                                         <!-- Attribution with style -->
-                                        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between pt-4 lg:pt-6 border-t border-muted/20 gap-4">
+                                        <div
+                                            class="flex flex-col sm:flex-row sm:items-center sm:justify-between pt-4 lg:pt-6 border-t border-muted/20 gap-4">
                                             <div>
-                                                <p class="font-semibold text-primary text-base lg:text-lg">Direction de D&S TRADING</p>
-                                                <p class="text-sm text-muted-foreground">Bobo-Dioulasso, Burkina Faso</p>
+                                                <p class="font-semibold text-primary text-base lg:text-lg">Direction de
+                                                    D&S TRADING</p>
+                                                <p class="text-sm text-muted-foreground">Bobo-Dioulasso, Burkina Faso
+                                                </p>
                                             </div>
                                             <div class="flex gap-2">
                                                 <div class="w-3 h-3 bg-secondary rounded-full"></div>
@@ -764,21 +845,26 @@
                                         </div>
                                     </div>
                                 </div>
-                                
+
                             </div>
 
                             <!-- Floating accent elements - adjusted for mobile -->
-                            <div class="absolute top-1/4 -right-4 lg:-right-6 w-6 h-6 lg:w-8 lg:h-8 bg-secondary rounded-lg rotate-45 animate-pulse"></div>
-                            <div class="absolute bottom-1/4 -left-4 lg:-left-6 w-4 h-4 lg:w-6 lg:h-6 bg-accent rounded-full animate-bounce" style="animation-delay: 1s;"></div>
+                            <div
+                                class="absolute top-1/4 -right-4 lg:-right-6 w-6 h-6 lg:w-8 lg:h-8 bg-secondary rounded-lg rotate-45 animate-pulse">
+                            </div>
+                            <div class="absolute bottom-1/4 -left-4 lg:-left-6 w-4 h-4 lg:w-6 lg:h-6 bg-accent rounded-full animate-bounce"
+                                style="animation-delay: 1s;"></div>
                         </div>
                     </div>
                 </div>
             </div>
-            
+
 
             <!-- Final transition to footer -->
             <div class="absolute bottom-0 left-0 right-0 h-12 bg-gradient-to-b from-transparent to-primary/20"></div>
-            <div class="absolute -bottom-2 left-1/2 -translate-x-1/2 w-4 h-4 bg-primary/30 rounded-full border border-white shadow-sm animate-pulse"></div>
+            <div
+                class="absolute -bottom-2 left-1/2 -translate-x-1/2 w-4 h-4 bg-primary/30 rounded-full border border-white shadow-sm animate-pulse">
+            </div>
         </section>
     </main>
 
@@ -802,11 +888,15 @@
                 <div>
                     <h4 class="text-lg font-semibold mb-4">Liens rapides</h4>
                     <ul class="space-y-2 text-sm">
-                        <li><a href="index.html" class="hover:text-secondary transition-colors duration-300">Accueil</a></li>
+                        <li><a href="index.html" class="hover:text-secondary transition-colors duration-300">Accueil</a>
+                        </li>
                         <li><a href="about.html" class="text-secondary">À propos</a></li>
-                        <li><a href="products.html" class="hover:text-secondary transition-colors duration-300">Produits</a></li>
-                        <li><a href="services.html" class="hover:text-secondary transition-colors duration-300">Services</a></li>
-                        <li><a href="contact.html" class="hover:text-secondary transition-colors duration-300">Contact</a></li>
+                        <li><a href="products.html"
+                                class="hover:text-secondary transition-colors duration-300">Produits</a></li>
+                        <li><a href="services.html"
+                                class="hover:text-secondary transition-colors duration-300">Services</a></li>
+                        <li><a href="contact.html"
+                                class="hover:text-secondary transition-colors duration-300">Contact</a></li>
                     </ul>
                 </div>
 
@@ -841,11 +931,12 @@
     <script>
         // Initialize Lucide icons
         lucide.createIcons();
-        
+
         // Initialize D&S Trading
-        document.addEventListener('DOMContentLoaded', function() {
+        document.addEventListener('DOMContentLoaded', function () {
             new DSTrading();
         });
     </script>
 </body>
+
 </html>

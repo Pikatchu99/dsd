@@ -1,18 +1,21 @@
 <!DOCTYPE html>
 <html lang="fr" class="font-poppins font-lato">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>D&S TRADING and Services SARL - Export de Produits Agricoles d'Afrique de l'Ouest</title>
-    <meta name="description" content="Valoriser les richesses agricoles d'Afrique de l'Ouest avec rigueur et transparence. Export de noix de cajou, karité, sésame, coton, cacao et plus.">
-    <meta name="keywords" content="export agricole, Afrique de l'Ouest, noix de cajou, karité, sésame, Burkina Faso, logistique">
-    
+    <meta name="description"
+        content="Valoriser les richesses agricoles d'Afrique de l'Ouest avec rigueur et transparence. Export de noix de cajou, karité, sésame, coton, cacao et plus.">
+    <meta name="keywords"
+        content="export agricole, Afrique de l'Ouest, noix de cajou, karité, sésame, Burkina Faso, logistique">
+
     <!-- Favicon -->
     <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
-    
+
     <!-- Local Fonts -->
     <link rel="stylesheet" href="assets/fonts/local-fonts.css">
-    
+
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 
     <style type="text/tailwindcss">
@@ -68,72 +71,11 @@
           --animate-fade-in-up: fade-in-up 0.8s ease-out 0.2s both;
         }
       </style>
-      
-    
-    <!-- Custom Styles -->
-    <style>
-        .glass {
-            background: rgba(255, 255, 255, 0.7);
-            backdrop-filter: blur(10px);
-            -webkit-backdrop-filter: blur(10px);
-            border: 1px solid rgba(255, 255, 255, 0.3);
-        }
-        
-        .glass-dark {
-            background: rgba(90, 56, 37, 0.7);
-            backdrop-filter: blur(10px);
-            -webkit-backdrop-filter: blur(10px);
-            border: 1px solid rgba(212, 160, 23, 0.2);
-        }
-        
-        .glass-secondary {
-            background: rgba(212, 160, 23, 0.7);
-            backdrop-filter: blur(10px);
-            -webkit-backdrop-filter: blur(10px);
-            border: 1px solid rgba(212, 160, 23, 0.2);
-        }
-        .clip-diagonal-left {
-            clip-path: polygon(20% 0, 100% 0, 100% 100%, 0 100%);
-        }
-        
-        @media (max-width: 1024px) {
-            .clip-diagonal-left {
-                clip-path: none;
-            }
-        }
-        
-        body {
-            font-family: 'Lato', sans-serif;
-        }
-        
-        h1, h2, h3, h4, h5, h6 {
-            font-family: 'Poppins', serif;
-        }
-        
-        /* Shimmer animation */
-        @keyframes shimmer {
-            0% {
-                transform: translateX(-150%) skewX(-12deg);
-                opacity: 0;
-            }
-            50% {
-                opacity: 1;
-            }
-            100% {
-                transform: translateX(150%) skewX(-12deg);
-                opacity: 0;
-            }
-        }
-        
-        .animate-shimmer {
-            animation: shimmer 2.5s ease-in-out infinite;
-            width: 50%;
-        }
-    </style>
-    
+    <link rel="stylesheet" href="assets/css/theme.css">
     <!-- Lucide Icons CDN -->
     <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
 </head>
+
 <body>
     <!-- NAVIGATION -->
     <nav class="fixed top-6 left-1/2 -translate-x-1/2 z-50 transition-all duration-500" id="navigation">
@@ -146,23 +88,32 @@
 
                 <!-- Desktop Navigation -->
                 <div class="hidden lg:flex items-center gap-6">
-                    <a href="index.html" class="text-foreground hover:text-secondary transition-colors duration-300 font-medium whitespace-nowrap relative group">
+                    <a href="index.html"
+                        class="text-foreground hover:text-secondary transition-colors duration-300 font-medium whitespace-nowrap relative group">
                         Accueil
-                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-secondary transition-all duration-300 group-hover:w-full"></span>
+                        <span
+                            class="absolute -bottom-1 left-0 w-0 h-0.5 bg-secondary transition-all duration-300 group-hover:w-full"></span>
                     </a>
-                    <a href="about.html" class="text-foreground hover:text-secondary transition-colors duration-300 font-medium whitespace-nowrap relative group">
+                    <a href="about.html"
+                        class="text-foreground hover:text-secondary transition-colors duration-300 font-medium whitespace-nowrap relative group">
                         À propos
-                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-secondary transition-all duration-300 group-hover:w-full"></span>
+                        <span
+                            class="absolute -bottom-1 left-0 w-0 h-0.5 bg-secondary transition-all duration-300 group-hover:w-full"></span>
                     </a>
-                    <a href="products.html" class="text-foreground hover:text-secondary transition-colors duration-300 font-medium whitespace-nowrap relative group">
+                    <a href="products.html"
+                        class="text-foreground hover:text-secondary transition-colors duration-300 font-medium whitespace-nowrap relative group">
                         Produits
-                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-secondary transition-all duration-300 group-hover:w-full"></span>
+                        <span
+                            class="absolute -bottom-1 left-0 w-0 h-0.5 bg-secondary transition-all duration-300 group-hover:w-full"></span>
                     </a>
-                    <a href="services.html" class="text-foreground hover:text-secondary transition-colors duration-300 font-medium whitespace-nowrap relative group">
+                    <a href="services.html"
+                        class="text-foreground hover:text-secondary transition-colors duration-300 font-medium whitespace-nowrap relative group">
                         Services
-                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-secondary transition-all duration-300 group-hover:w-full"></span>
+                        <span
+                            class="absolute -bottom-1 left-0 w-0 h-0.5 bg-secondary transition-all duration-300 group-hover:w-full"></span>
                     </a>
-                    <a href="contact.html" class="bg-secondary hover:bg-secondary/90 text-secondary-foreground rounded-full px-6 py-2 font-medium transition-colors duration-300 text-sm">
+                    <a href="contact.html"
+                        class="bg-secondary hover:bg-secondary/90 text-secondary-foreground rounded-full px-6 py-2 font-medium transition-colors duration-300 text-sm">
                         Contact
                     </a>
                 </div>
@@ -176,15 +127,23 @@
         </div>
 
         <!-- Mobile Menu -->
-        <div class="lg:hidden fixed top-24 left-1/2 -translate-x-1/2 z-40 bg-white/95 backdrop-blur-xl rounded-2xl p-4 shadow-xl border border-white/20 hidden transition-all duration-300 transform max-w-xs w-80 glass" id="mobile-menu">
+        <div class="lg:hidden fixed top-24 left-1/2 -translate-x-1/2 z-40 bg-white/95 backdrop-blur-xl rounded-2xl p-4 shadow-xl border border-white/20 hidden transition-all duration-300 transform max-w-xs w-80 glass"
+            id="mobile-menu">
             <div class="flex flex-col gap-3">
-                <a href="index.html" class="text-foreground hover:text-secondary transition-colors duration-300 font-medium py-2 px-2 rounded-lg hover:bg-secondary/10">Accueil</a>
-                <a href="about.html" class="text-foreground hover:text-secondary transition-colors duration-300 font-medium py-2 px-2 rounded-lg hover:bg-secondary/10">À propos</a>
-                <a href="products.html" class="text-foreground hover:text-secondary transition-colors duration-300 font-medium py-2 px-2 rounded-lg hover:bg-secondary/10">Produits</a>
-                <a href="services.html" class="text-foreground hover:text-secondary transition-colors duration-300 font-medium py-2 px-2 rounded-lg hover:bg-secondary/10">Services</a>
-                <a href="contact.html" class="text-foreground hover:text-secondary transition-colors duration-300 font-medium py-2 px-2 rounded-lg hover:bg-secondary/10">Contact</a>
+                <a href="index.html"
+                    class="text-foreground hover:text-secondary transition-colors duration-300 font-medium py-2 px-2 rounded-lg hover:bg-secondary/10">Accueil</a>
+                <a href="about.html"
+                    class="text-foreground hover:text-secondary transition-colors duration-300 font-medium py-2 px-2 rounded-lg hover:bg-secondary/10">À
+                    propos</a>
+                <a href="products.html"
+                    class="text-foreground hover:text-secondary transition-colors duration-300 font-medium py-2 px-2 rounded-lg hover:bg-secondary/10">Produits</a>
+                <a href="services.html"
+                    class="text-foreground hover:text-secondary transition-colors duration-300 font-medium py-2 px-2 rounded-lg hover:bg-secondary/10">Services</a>
+                <a href="contact.html"
+                    class="text-foreground hover:text-secondary transition-colors duration-300 font-medium py-2 px-2 rounded-lg hover:bg-secondary/10">Contact</a>
                 <div class="border-t border-gray-200 pt-3 mt-2">
-                    <a href="contact.html" class="bg-secondary hover:bg-secondary/90 text-secondary-foreground w-full rounded-full py-2.5 px-4 text-center font-medium transition-colors duration-300 block">
+                    <a href="contact.html"
+                        class="bg-secondary hover:bg-secondary/90 text-secondary-foreground w-full rounded-full py-2.5 px-4 text-center font-medium transition-colors duration-300 block">
                         Nous contacter
                     </a>
                 </div>
@@ -199,32 +158,39 @@
             <!-- Background with diagonal split -->
             <div class="absolute inset-0 z-0">
                 <div class="absolute inset-0 bg-gradient-to-br from-primary via-primary/90 to-accent"></div>
-                <div class="absolute top-0 right-0 w-1/2 h-full bg-cover bg-center opacity-30 clip-diagonal-left" style="background-image: url('assets/images/african-agricultural-fields-with-golden-sunset.jpg');"></div>
+                <div class="absolute top-0 right-0 w-1/2 h-full bg-cover bg-center opacity-30 clip-diagonal-left"
+                    style="background-image: url('assets/images/african-agricultural-fields-with-golden-sunset.jpg');">
+                </div>
             </div>
 
             <!-- Floating decorative elements -->
             <div class="absolute top-20 right-20 w-32 h-32 rounded-full bg-secondary/20 blur-3xl animate-pulse"></div>
-            <div class="absolute bottom-40 left-20 w-40 h-40 rounded-full bg-accent/20 blur-3xl animate-pulse" style="animation-delay: 1000ms;"></div>
+            <div class="absolute bottom-40 left-20 w-40 h-40 rounded-full bg-accent/20 blur-3xl animate-pulse"
+                style="animation-delay: 1000ms;"></div>
 
             <!-- Hero Content -->
             <div class="relative z-10 container mx-auto px-4 lg:px-8">
                 <div class="grid lg:grid-cols-2 gap-12 items-center">
                     <div class="text-primary-foreground">
-                        <div class="inline-block px-4 py-2 rounded-full bg-secondary/20 backdrop-blur-sm mb-6 text-sm font-medium animate-fade-in">
+                        <div
+                            class="inline-block px-4 py-2 rounded-full bg-secondary/20 backdrop-blur-sm mb-6 text-sm font-medium animate-fade-in">
                             Export agricole d'excellence
                         </div>
-                        <h1 class="text-5xl md:text-7xl font-bold mb-6 animate-fade-in leading-[1.1]">
+                        <h1 class="text-4xl md:text-5xl font-bold mb-6 animate-fade-in leading-[1.1]">
                             Valoriser les richesses agricoles d'Afrique
                         </h1>
                         <p class="text-xl md:text-2xl mb-8 leading-relaxed animate-fade-in-up opacity-90">
-                            Avec rigueur et transparence, nous connectons les producteurs africains aux marchés internationaux.
+                            Avec rigueur et transparence, nous connectons les producteurs africains aux marchés
+                            internationaux.
                         </p>
                         <div class="flex flex-col sm:flex-row gap-4 animate-fade-in-up">
-                            <a href="products.html" class="bg-secondary hover:bg-secondary/90 text-secondary-foreground text-lg rounded-full px-6 py-3 font-medium transition-all duration-300 inline-flex items-center justify-center">
+                            <a href="products.html"
+                                class="bg-secondary hover:bg-secondary/90 text-secondary-foreground text-lg rounded-full px-6 py-3 font-medium transition-all duration-300 inline-flex items-center justify-center">
                                 Découvrir nos produits
                                 <i data-lucide="arrow-right" class="ml-2" style="width: 20px; height: 20px;"></i>
                             </a>
-                            <a href="contact.html" class="bg-white/10 backdrop-blur-sm border border-white text-white hover:bg-white/20 text-lg rounded-full px-6 py-3 font-medium transition-all duration-300 inline-flex items-center justify-center">
+                            <a href="contact.html"
+                                class="bg-white/10 backdrop-blur-sm border border-white text-white hover:bg-white/20 text-lg rounded-full px-6 py-3 font-medium transition-all duration-300 inline-flex items-center justify-center">
                                 Nous contacter
                             </a>
                         </div>
@@ -232,18 +198,22 @@
 
                     <!-- Floating stats cards -->
                     <div class="hidden lg:flex flex-col gap-6">
-                        <div class="glass-secondary rounded-3xl p-6 ml-auto max-w-xs backdrop-blur-xl border border-white/20 hover:scale-105 transition-transform duration-300">
+                        <div
+                            class="glass-secondary rounded-3xl p-6 ml-auto max-w-xs backdrop-blur-xl border border-white/20 hover:scale-105 transition-transform duration-300">
                             <i data-lucide="globe" class="text-secondary mb-3" style="width: 32px; height: 32px;"></i>
                             <div class="text-4xl font-bold text-primary-foreground mb-2">12+</div>
                             <div class="text-primary-foreground/80">Produits agricoles d'excellence</div>
                         </div>
-                        <div class="glass-dark rounded-3xl p-6 mr-auto max-w-xs backdrop-blur-xl border border-white/20 hover:scale-105 transition-transform duration-300">
+                        <div
+                            class="glass-dark rounded-3xl p-6 mr-auto max-w-xs backdrop-blur-xl border border-white/20 hover:scale-105 transition-transform duration-300">
                             <i data-lucide="award" class="text-secondary mb-3" style="width: 32px; height: 32px;"></i>
                             <div class="text-4xl font-bold text-primary-foreground mb-2">100%</div>
                             <div class="text-primary-foreground/80">Qualité certifiée export</div>
                         </div>
-                        <div class="glass-secondary rounded-3xl p-6 ml-auto max-w-xs backdrop-blur-xl border border-white/20 hover:scale-105 transition-transform duration-300">
-                            <i data-lucide="trending-up" class="text-secondary mb-3" style="width: 32px; height: 32px;"></i>
+                        <div
+                            class="glass-secondary rounded-3xl p-6 ml-auto max-w-xs backdrop-blur-xl border border-white/20 hover:scale-105 transition-transform duration-300">
+                            <i data-lucide="trending-up" class="text-secondary mb-3"
+                                style="width: 32px; height: 32px;"></i>
                             <div class="text-4xl font-bold text-primary-foreground mb-2">4</div>
                             <div class="text-primary-foreground/80">Ports internationaux couverts</div>
                         </div>
@@ -269,43 +239,55 @@
                 <!-- Bento Grid -->
                 <div class="grid grid-cols-1 md:grid-cols-6 gap-6 max-w-7xl mx-auto">
                     <!-- Large feature - Products -->
-                    <a href="products.html" class="md:col-span-4 md:row-span-2 group relative overflow-hidden rounded-3xl">
+                    <a href="products.html"
+                        class="md:col-span-4 md:row-span-2 group relative overflow-hidden rounded-3xl">
                         <div class="absolute inset-0 bg-gradient-to-br from-accent/90 to-accent">
-                            <img src="assets/images/cashew-nuts-in-basket.jpg" alt="Produits" class="w-full h-full object-cover opacity-20 group-hover:scale-110 transition-transform duration-700">
+                            <img src="assets/images/cashew-nuts-in-basket.jpg" alt="Produits"
+                                class="w-full h-full object-cover opacity-20 group-hover:scale-110 transition-transform duration-700">
                         </div>
                         <div class="relative z-10 p-12 h-full flex flex-col justify-between min-h-[400px]">
                             <div>
-                                <div class="w-20 h-20 rounded-full bg-white/20 backdrop-blur-sm flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                                <div
+                                    class="w-20 h-20 rounded-full bg-white/20 backdrop-blur-sm flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
                                     <i data-lucide="sprout" class="text-white" style="width: 40px; height: 40px;"></i>
                                 </div>
                                 <h3 class="text-4xl font-bold mb-4 text-white">Produits</h3>
                                 <p class="text-white/90 text-lg leading-relaxed max-w-md">
-                                    Une gamme complète de produits agricoles d'excellence : noix de cajou, karité, sésame, coton, cacao et plus encore.
+                                    Une gamme complète de produits agricoles d'excellence : noix de cajou, karité,
+                                    sésame, coton, cacao et plus encore.
                                 </p>
                             </div>
                             <div class="flex items-center gap-2 text-white font-medium">
                                 Découvrir nos produits
-                                <i data-lucide="arrow-right" class="group-hover:translate-x-2 transition-transform duration-300" style="width: 20px; height: 20px;"></i>
+                                <i data-lucide="arrow-right"
+                                    class="group-hover:translate-x-2 transition-transform duration-300"
+                                    style="width: 20px; height: 20px;"></i>
                             </div>
                         </div>
                     </a>
 
                     <!-- Medium feature - Services -->
-                    <a href="services.html" class="md:col-span-2 md:row-span-2 group relative overflow-hidden rounded-3xl">
+                    <a href="services.html"
+                        class="md:col-span-2 md:row-span-2 group relative overflow-hidden rounded-3xl">
                         <div class="absolute inset-0 bg-gradient-to-br from-secondary/90 to-secondary">
-                            <img src="assets/images/logistics-trucks-and-shipping-containers.jpg" alt="Services" class="w-full h-full object-cover opacity-20 group-hover:scale-110 transition-transform duration-700">
+                            <img src="assets/images/logistics-trucks-and-shipping-containers.jpg" alt="Services"
+                                class="w-full h-full object-cover opacity-20 group-hover:scale-110 transition-transform duration-700">
                         </div>
                         <div class="relative z-10 p-8 h-full flex flex-col justify-between min-h-[400px]">
                             <div>
-                                <div class="w-16 h-16 rounded-full bg-white/20 backdrop-blur-sm flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                                <div
+                                    class="w-16 h-16 rounded-full bg-white/20 backdrop-blur-sm flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
                                     <i data-lucide="truck" class="text-white" style="width: 32px; height: 32px;"></i>
                                 </div>
                                 <h3 class="text-3xl font-bold mb-4 text-white">Services</h3>
-                                <p class="text-white/90 leading-relaxed">Solutions logistiques complètes pour vos exportations</p>
+                                <p class="text-white/90 leading-relaxed">Solutions logistiques complètes pour vos
+                                    exportations</p>
                             </div>
                             <div class="flex items-center gap-2 text-white font-medium text-sm">
                                 En savoir plus
-                                <i data-lucide="arrow-right" class="group-hover:translate-x-2 transition-transform duration-300" style="width: 16px; height: 16px;"></i>
+                                <i data-lucide="arrow-right"
+                                    class="group-hover:translate-x-2 transition-transform duration-300"
+                                    style="width: 16px; height: 16px;"></i>
                             </div>
                         </div>
                     </a>
@@ -314,7 +296,8 @@
                     <a href="about.html" class="md:col-span-2 group relative overflow-hidden rounded-3xl">
                         <div class="absolute inset-0 bg-gradient-to-br from-primary/90 to-primary"></div>
                         <div class="relative z-10 p-8 h-full flex flex-col justify-between min-h-[200px]">
-                            <div class="w-14 h-14 rounded-full bg-white/20 backdrop-blur-sm flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
+                            <div
+                                class="w-14 h-14 rounded-full bg-white/20 backdrop-blur-sm flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
                                 <i data-lucide="shield" class="text-white" style="width: 28px; height: 28px;"></i>
                             </div>
                             <div>
@@ -325,12 +308,14 @@
                     </a>
 
                     <!-- Stats cards -->
-                    <div class="md:col-span-2 rounded-3xl glass p-8 flex flex-col justify-center items-center text-center min-h-[200px] hover:scale-105 transition-transform duration-300">
+                    <div
+                        class="md:col-span-2 rounded-3xl glass p-8 flex flex-col justify-center items-center text-center min-h-[200px] hover:scale-105 transition-transform duration-300">
                         <div class="text-5xl font-bold text-primary mb-2">12+</div>
                         <div class="text-muted-foreground">Produits agricoles</div>
                     </div>
 
-                    <div class="md:col-span-2 rounded-3xl glass p-8 flex flex-col justify-center items-center text-center min-h-[200px] hover:scale-105 transition-transform duration-300">
+                    <div
+                        class="md:col-span-2 rounded-3xl glass p-8 flex flex-col justify-center items-center text-center min-h-[200px] hover:scale-105 transition-transform duration-300">
                         <div class="text-5xl font-bold text-secondary mb-2">4</div>
                         <div class="text-muted-foreground">Ports couverts</div>
                     </div>
@@ -341,28 +326,38 @@
         <!-- PARTENAIRE SECTION -->
         <section class="relative py-32 overflow-hidden">
             <div class="absolute inset-0 bg-gradient-to-br from-muted/50 to-background"></div>
-            <div class="absolute inset-0 bg-primary/5" style="clip-path: polygon(0 10%, 100% 0, 100% 90%, 0 100%);"></div>
+            <div class="absolute inset-0 bg-primary/5" style="clip-path: polygon(0 10%, 100% 0, 100% 90%, 0 100%);">
+            </div>
 
             <div class="container mx-auto px-4 lg:px-8 relative z-10">
                 <div class="max-w-4xl mx-auto text-center">
                     <h2 class="text-4xl md:text-5xl font-bold mb-6 text-primary">Partenaire de confiance</h2>
                     <p class="text-xl text-muted-foreground leading-relaxed mb-12">
-                        Nous travaillons avec des producteurs locaux et des partenaires internationaux pour garantir la qualité et la traçabilité de nos produits.
+                        Nous travaillons avec des producteurs locaux et des partenaires internationaux pour garantir la
+                        qualité et la traçabilité de nos produits.
                     </p>
 
                     <!-- Floating partner cards -->
                     <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
-                        <div class="glass rounded-2xl overflow-hidden hover:scale-105 transition-all duration-300 hover:shadow-xl aspect-square">
-                            <img src="https://placehold.co/600x400" alt="Partenaire 1" class="w-full h-full object-cover filter grayscale hover:grayscale-0 transition-all duration-300">
+                        <div
+                            class="glass rounded-2xl overflow-hidden hover:scale-105 transition-all duration-300 hover:shadow-xl aspect-square">
+                            <img src="https://placehold.co/600x400" alt="Partenaire 1"
+                                class="w-full h-full object-cover filter grayscale hover:grayscale-0 transition-all duration-300">
                         </div>
-                        <div class="glass rounded-2xl overflow-hidden hover:scale-105 transition-all duration-300 hover:shadow-xl transform translate-y-5 aspect-square">
-                            <img src="https://placehold.co/600x400" alt="Partenaire 2" class="w-full h-full object-cover filter grayscale hover:grayscale-0 transition-all duration-300">
+                        <div
+                            class="glass rounded-2xl overflow-hidden hover:scale-105 transition-all duration-300 hover:shadow-xl transform translate-y-5 aspect-square">
+                            <img src="https://placehold.co/600x400" alt="Partenaire 2"
+                                class="w-full h-full object-cover filter grayscale hover:grayscale-0 transition-all duration-300">
                         </div>
-                        <div class="glass rounded-2xl overflow-hidden hover:scale-105 transition-all duration-300 hover:shadow-xl aspect-square">
-                            <img src="https://placehold.co/600x400" alt="Partenaire 3" class="w-full h-full object-cover filter grayscale hover:grayscale-0 transition-all duration-300">
+                        <div
+                            class="glass rounded-2xl overflow-hidden hover:scale-105 transition-all duration-300 hover:shadow-xl aspect-square">
+                            <img src="https://placehold.co/600x400" alt="Partenaire 3"
+                                class="w-full h-full object-cover filter grayscale hover:grayscale-0 transition-all duration-300">
                         </div>
-                        <div class="glass rounded-2xl overflow-hidden hover:scale-105 transition-all duration-300 hover:shadow-xl transform translate-y-5 aspect-square">
-                            <img src="https://placehold.co/600x400" alt="Partenaire 4" class="w-full h-full object-cover filter grayscale hover:grayscale-0 transition-all duration-300">
+                        <div
+                            class="glass rounded-2xl overflow-hidden hover:scale-105 transition-all duration-300 hover:shadow-xl transform translate-y-5 aspect-square">
+                            <img src="https://placehold.co/600x400" alt="Partenaire 4"
+                                class="w-full h-full object-cover filter grayscale hover:grayscale-0 transition-all duration-300">
                         </div>
                     </div>
                 </div>
@@ -373,7 +368,8 @@
         <section class="relative py-20 overflow-hidden">
             <!-- Background Image -->
             <div class="absolute inset-0">
-                <img src="assets/images/african-agricultural-fields-with-golden-sunset.jpg" alt="" class="w-full h-full object-cover">
+                <img src="assets/images/african-agricultural-fields-with-golden-sunset.jpg" alt=""
+                    class="w-full h-full object-cover">
                 <div class="absolute inset-0 bg-primary/80"></div>
             </div>
 
@@ -386,14 +382,18 @@
                     <p class="text-xl text-white/90 mb-8">
                         Contactez-nous pour développer vos ventes à l'international
                     </p>
-                    
+
                     <!-- CTA Buttons -->
                     <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
-                        <a href="contact.html" class="group relative bg-secondary hover:bg-secondary/90 text-white font-semibold text-lg px-8 py-2 rounded-full transition-all duration-300 inline-flex items-center justify-center shadow-lg hover:shadow-xl overflow-hidden">
+                        <a href="contact.html"
+                            class="group relative bg-secondary hover:bg-secondary/90 text-white font-semibold text-lg px-8 py-2 rounded-full transition-all duration-300 inline-flex items-center justify-center shadow-lg hover:shadow-xl overflow-hidden">
                             <!-- Shimmer effect -->
-                            <div class="absolute inset-0 bg-gradient-to-r from-transparent via-white/80 to-transparent transform -skew-x-12 animate-shimmer w-full h-full"></div>
+                            <div
+                                class="absolute inset-0 bg-gradient-to-r from-transparent via-white/80 to-transparent transform -skew-x-12 animate-shimmer w-full h-full">
+                            </div>
                             <span class="relative z-10">Demander un devis</span>
-                            <i data-lucide="arrow-right" class="ml-2 relative z-10" style="width: 20px; height: 20px;"></i>
+                            <i data-lucide="arrow-right" class="ml-2 relative z-10"
+                                style="width: 20px; height: 20px;"></i>
                         </a>
                     </div>
                 </div>
@@ -422,16 +422,20 @@
                     <h4 class="text-lg font-semibold mb-4 font-serif">Liens rapides</h4>
                     <ul class="space-y-2">
                         <li>
-                            <a href="about.html" class="hover:text-secondary transition-colors duration-300">À propos</a>
+                            <a href="about.html" class="hover:text-secondary transition-colors duration-300">À
+                                propos</a>
                         </li>
                         <li>
-                            <a href="products.html" class="hover:text-secondary transition-colors duration-300">Nos produits</a>
+                            <a href="products.html" class="hover:text-secondary transition-colors duration-300">Nos
+                                produits</a>
                         </li>
                         <li>
-                            <a href="services.html" class="hover:text-secondary transition-colors duration-300">Nos services</a>
+                            <a href="services.html" class="hover:text-secondary transition-colors duration-300">Nos
+                                services</a>
                         </li>
                         <li>
-                            <a href="contact.html" class="hover:text-secondary transition-colors duration-300">Contact</a>
+                            <a href="contact.html"
+                                class="hover:text-secondary transition-colors duration-300">Contact</a>
                         </li>
                     </ul>
                 </div>
@@ -442,23 +446,27 @@
                     <ul class="space-y-3">
                         <li class="flex items-start gap-2">
                             <i data-lucide="mail" class="mt-0.5 flex-shrink-0" style="width: 20px; height: 20px;"></i>
-                            <a href="mailto:contact@dstradinggroup.com" class="hover:text-secondary transition-colors duration-300">
+                            <a href="mailto:contact@dstradinggroup.com"
+                                class="hover:text-secondary transition-colors duration-300">
                                 contact@dstradinggroup.com
                             </a>
                         </li>
                         <li class="flex items-start gap-2">
                             <i data-lucide="phone" class="mt-0.5 flex-shrink-0" style="width: 20px; height: 20px;"></i>
                             <div>
-                                <a href="tel:+22660909595" class="hover:text-secondary transition-colors duration-300 block">
+                                <a href="tel:+22660909595"
+                                    class="hover:text-secondary transition-colors duration-300 block">
                                     +226 60 90 95 95
                                 </a>
-                                <a href="tel:+22674367535" class="hover:text-secondary transition-colors duration-300 block">
+                                <a href="tel:+22674367535"
+                                    class="hover:text-secondary transition-colors duration-300 block">
                                     +226 74 36 75 35
                                 </a>
                             </div>
                         </li>
                         <li class="flex items-start gap-2">
-                            <i data-lucide="map-pin" class="mt-0.5 flex-shrink-0" style="width: 20px; height: 20px;"></i>
+                            <i data-lucide="map-pin" class="mt-0.5 flex-shrink-0"
+                                style="width: 20px; height: 20px;"></i>
                             <span>Bobo-Dioulasso, Burkina Faso</span>
                         </li>
                     </ul>
@@ -476,9 +484,10 @@
     <script>
         // Initialize Lucide icons
         lucide.createIcons();
-        
+
         // Set current year
         document.getElementById('current-year').textContent = new Date().getFullYear();
     </script>
 </body>
+
 </html>
