@@ -112,16 +112,15 @@
                             class="absolute -bottom-1 left-0 w-0 h-0.5 bg-secondary transition-all duration-300 group-hover:w-full"></span>
                     </a>
                     <a href="contact.html"
-                        class="text-secondary transition-colors duration-300 font-medium whitespace-nowrap relative group">
+                        class="bg-secondary hover:bg-secondary/90 text-secondary-foreground rounded-full px-6 py-2 font-medium transition-colors duration-300 text-sm">
                         Contact
-                        <span
-                            class="absolute -bottom-1 left-0 w-full h-0.5 bg-secondary transition-all duration-300"></span>
                     </a>
                 </div>
 
                 <!-- Mobile Menu Button -->
-                <button class="lg:hidden text-primary" id="mobile-menu-button">
-                    <i data-lucide="menu" style="width: 24px; height: 24px;"></i>
+                <button class="lg:hidden text-foreground ml-4" id="mobile-menu-btn" aria-label="Toggle menu">
+                    <i data-lucide="menu" id="menu-icon" style="width: 24px; height: 24px;"></i>
+                    <i data-lucide="x" id="close-icon" style="width: 24px; height: 24px; display: none;"></i>
                 </button>
             </div>
         </div>
@@ -140,11 +139,11 @@
                 <a href="services.html"
                     class="text-foreground hover:text-secondary transition-colors duration-300 font-medium py-2 px-2 rounded-lg hover:bg-secondary/10">Services</a>
                 <a href="contact.html"
-                    class="text-secondary transition-colors duration-300 font-medium py-2 px-2 rounded-lg bg-secondary/10">Contact</a>
+                    class="text-foreground hover:text-secondary transition-colors duration-300 font-medium py-2 px-2 rounded-lg hover:bg-secondary/10">Contact</a>
                 <div class="border-t border-gray-200 pt-3 mt-2">
-                    <a href="tel:+22660909595"
+                    <a href="contact.html"
                         class="bg-secondary hover:bg-secondary/90 text-secondary-foreground w-full rounded-full py-2.5 px-4 text-center font-medium transition-colors duration-300 block">
-                        Appelez-nous
+                        Nous contacter
                     </a>
                 </div>
             </div>
@@ -177,7 +176,8 @@
                                 class="flex items-center gap-4 p-6 glass rounded-3xl hover:shadow-xl transition-all duration-300 border border-white/20 group">
                                 <div
                                     class="w-14 h-14 rounded-full bg-secondary/20 flex items-center justify-center group-hover:scale-110 transition-transform">
-                                    <i data-lucide="phone" class="text-secondary" style="width: 24px; height: 24px;"></i>
+                                    <i data-lucide="phone" class="text-secondary"
+                                        style="width: 24px; height: 24px;"></i>
                                 </div>
                                 <div>
                                     <div class="text-sm text-muted-foreground mb-1">Appelez-nous</div>
@@ -395,15 +395,10 @@
                         <div class="absolute -bottom-6 -right-6 w-32 h-32 bg-accent/10 rounded-[2rem] -z-10"></div>
 
                         <div class="glass rounded-[3rem] overflow-hidden border border-white/20">
-                            <iframe 
-                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d125252.95827861031!2d-4.3851217378996745!3d11.17616115054324!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xe34fb9f961baa8d%3A0x5875e52d3bab1fdb!2sGrande%20Mosqu%C3%A9e%20de%20Bobo-Dioulasso!5e0!3m2!1sfr!2sbj!4v1760624418308!5m2!1sfr!2sbj" 
-                                width="100%" 
-                                height="500" 
-                                style="border:0;" 
-                                allowfullscreen="" 
-                                loading="lazy" 
-                                referrerpolicy="no-referrer-when-downgrade"
-                                class="w-full">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d125252.95827861031!2d-4.3851217378996745!3d11.17616115054324!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xe34fb9f961baa8d%3A0x5875e52d3bab1fdb!2sGrande%20Mosqu%C3%A9e%20de%20Bobo-Dioulasso!5e0!3m2!1sfr!2sbj!4v1760624418308!5m2!1sfr!2sbj"
+                                width="100%" height="500" style="border:0;" allowfullscreen="" loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade" class="w-full">
                             </iframe>
                         </div>
                     </div>
@@ -434,8 +429,8 @@
                 <div>
                     <h4 class="text-lg font-semibold mb-4">Liens rapides</h4>
                     <ul class="space-y-2 text-sm">
-                        <li><a href="index.html"
-                                class="hover:text-secondary transition-colors duration-300">Accueil</a></li>
+                        <li><a href="index.html" class="hover:text-secondary transition-colors duration-300">Accueil</a>
+                        </li>
                         <li><a href="about.html" class="hover:text-secondary transition-colors duration-300">À
                                 propos</a></li>
                         <li><a href="products.html"
